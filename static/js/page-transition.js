@@ -26,6 +26,7 @@
 
   function shouldHandle(link, evt) {
     if (!link) return false;
+    if (evt.defaultPrevented || evt.button !== 0) return false;
     if (link.target && link.target !== "_self") return false;
     if (link.hasAttribute("download")) return false;
     if (link.getAttribute("rel") === "external") return false;

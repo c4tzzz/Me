@@ -2,21 +2,48 @@
   "cve": [
     {
       "type": "CVE",
-      "published": "2026-04-23",
+      "published": "2026-08-31",
       "status": "Corrected",
-      "id": "CVE-2026-42456",
-      "slug": "cve-2026-42456",
-      "source": "https://github.com/Mintplex-Labs/anything-llm/security/advisories/GHSA-jwqg-jfg3-x5vv",
-      "path": "/research/view.html?slug=cve-2026-42456"
+      "id": "CVE-2026-91933",
+      "source": "https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-gggp-6qmf-xwwc",
+      "slug": "cve-2026-91933",
+      "path": "/research/view.html?slug=cve-2026-91933"
+    },
+    {
+      "type": "CVE",
+      "published": "2026-08-28",
+      "status": "Corrected",
+      "id": "CVE-2026-90534",
+      "source": "https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-hqvm-7539-v83j",
+      "slug": "cve-2026-90534",
+      "path": "/research/view.html?slug=cve-2026-90534"
     },
     {
       "type": "CVE",
       "published": "2026-08-05",
       "status": "Corrected",
       "id": "CVE-2026-7663",
-      "slug": "cve-2026-7663",
       "source": "https://www.ibm.com/support/pages/node/7277570",
+      "slug": "cve-2026-7663",
       "path": "/research/view.html?slug=cve-2026-7663"
+    },
+    {
+      "type": "CVE",
+      "published": "2026-05-19",
+      "status": "Corrected",
+      "id": "CVE-2026-47713",
+      "source": "https://github.com/Mintplex-Labs/anything-llm/security/advisories/GHSA-h349-hp2v-8rhw",
+      "slug": "cve-2026-47713",
+      "path": "/research/view.html?slug=cve-2026-47713"
+    },
+    {
+      "type": "CVE",
+      "published": "2026-04-23",
+      "status": "Corrected",
+      "id": "CVE-2026-42456",
+      "source": "https://github.com/Mintplex-Labs/anything-llm/security/advisories/GHSA-jwqg-jfg3-x5vv",
+      "slug": "cve-2026-42456",
+      "path": "/research/view.html?slug=cve-2026-42456"
     }
   ],
   "draft": []

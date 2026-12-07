@@ -9,13 +9,13 @@
   const normalizedSlug = (slugFromQuery || normalizedPathSlug).trim();
 
   const headerEl = document.getElementById("report-title");
-  const sourceEl = document.getElementById("report-source");
   const bodyEl = document.getElementById("report-body");
 
   if (!bodyEl) return;
 
   if (!normalizedSlug) {
     bodyEl.innerHTML = "<p>Slug missing for this report.</p>";
+    bodyEl.setAttribute("aria-busy", "false");
     return;
   }
 
@@ -68,24 +68,11 @@
 
   const renderMeta = (meta, fallbackId) => {
     const slugId = fallbackId.replace(/_/g, "-").toUpperCase();
-    const displayTitle = meta.title || meta.id || slugId;
-
-    if (headerEl) headerEl.textContent = displayTitle;
-
-    if (document && document.title) {
-      document.title = `${displayTitle} | research | c4tz`;
-    }
-
-    if (sourceEl) {
-      if (meta.source) {
-        sourceEl.href = meta.source;
-        sourceEl.textContent = "View source";
-        sourceEl.hidden = false;
-      } else {
-        sourceEl.removeAttribute("href");
-        sourceEl.hidden = true;
-      }
-    }
+    const id = meta.id || slugId;
+    if (headerEl) headerEl.textContent = id;
+    document.title = `${id} | research | c4tz`;
+    const originalReport = ["CVE-2026-42456", "CVE-2026-7663"].includes(id);
+    document.body.classList.toggle("research-detail-page", !originalReport);
   };
 
   const loadMarkdown = async (postSlug) => {
@@ -99,7 +86,7 @@
     const uniqueCandidates = [...new Set(candidates)];
 
     for (const candidate of uniqueCandidates) {
-      const response = await fetch(candidate);
+      const response = await fetch(candidate, { cache: "no-cache" });
       if (response.ok) {
         return response.text();
       }
@@ -126,8 +113,6 @@
     const meta = parsed.metadata;
     const fallbackId = postSlug.replace(/_/g, "-").toUpperCase();
 
-    renderMeta(meta, fallbackId);
-
     const raw = parsed.content || "";
     if (window.marked) {
       bodyEl.innerHTML = window.marked.parse(raw);
@@ -136,6 +121,10 @@
     }
 
     applyRelativeAssetRewrite(bodyEl, postSlug);
+    bodyEl.querySelector(":scope > p")?.classList.add("research-opening");
+    renderMeta(meta, fallbackId);
+    bodyEl.setAttribute("aria-busy", "false");
+    document.dispatchEvent(new Event("report:loaded"));
   };
 
   loadMarkdown(normalizedSlug)
@@ -145,7 +134,7 @@
     .catch(() => {
       if (headerEl) headerEl.textContent = normalizedSlug;
       document.title = `${normalizedSlug} | research | c4tz`;
-      if (sourceEl) sourceEl.hidden = true;
+      bodyEl.setAttribute("aria-busy", "false");
       bodyEl.innerHTML = "<p>Impossible to load this report.</p>";
     });
 })();

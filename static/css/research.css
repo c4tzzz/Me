@@ -1,0 +1,25 @@
+/* Reading layout for the three added reports. Original reports use the shared CVE style. */
+.research-detail-page .content { width: min(760px, 100%); }
+.research-detail-page #report-body { padding-bottom: 44px; }
+.research-detail-page #report-body > .research-opening { color: #dedede; }
+.research-detail-page #report-body h2 { margin-top: 32px; margin-bottom: 10px; }
+.research-detail-page #report-body h3 { margin-top: 24px; margin-bottom: 8px; }
+.research-detail-page #report-body pre { margin: 16px 0 20px; }
+.research-detail-page #report-body li + li { margin-top: 4px; }
+.research-detail-page .prose .research-meme {
+  float: none;
+  width: min(520px, 100%);
+  margin: 28px auto 32px;
+}
+.research-detail-page .prose .research-meme img {
+  width: 100%;
+  max-width: 100%;
+  max-height: none;
+  border-radius: 3px;
+}
+.research-detail-page .prose .research-meme figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font: 400 .875rem/1.6 var(--article-sans);
+  text-align: center;
+}

