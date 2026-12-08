@@ -9,6 +9,21 @@
 
 <link id="site-favicon" rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=20261208-3"/>
 <script defer src="/static/js/favicon.js?v=20261208-3"></script>
+<style>
+.about-page .about-main {
+  width: 100%;
+  max-width: 460px;
+  padding-block: 18px;
+}
+.about-page .about-artwork {
+  display: block;
+  width: min(240px, 76vw, 34vh);
+  width: min(240px, 76vw, 34svh);
+  height: auto;
+  margin: 0 auto 22px;
+  border-radius: 2px;
+}
+</style>
 </head>
 <body class="about-page">
 <div class="page">
@@ -16,6 +31,7 @@
 <div class="content">
 <main class="main">
 <section aria-labelledby="about-name" class="about-main">
+<img class="about-artwork" src="/static/image/about-cat-art.webp" width="240" height="325" alt="Un chat noir dans une composition dorée inspirée du Baiser de Klimt" decoding="async"/>
 <h1 class="about-name" id="about-name">c4tz</h1>
 <p class="about-skills">network · red team · ia · purple</p>
 <details class="about-links">
